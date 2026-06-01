@@ -9,11 +9,11 @@ Built with [Astro](https://astro.build) and deployed to GitHub Pages at
 
 All listings live as plain data — no HTML needed:
 
-| What | File |
-| --- | --- |
+| What        | File                        |
+| ----------- | --------------------------- |
 | Restaurants | `src/data/restaurants.yaml` |
-| Wineries | `src/data/wineries.yaml` |
-| Activities | `src/data/activities.yaml` |
+| Wineries    | `src/data/wineries.yaml`    |
+| Activities  | `src/data/activities.yaml`  |
 
 Edit the YAML, commit, and the site redeploys automatically. Schemas are defined
 in `src/content.config.ts`.

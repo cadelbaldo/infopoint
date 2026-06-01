@@ -14,7 +14,8 @@ const { name, mapUrl, description, outdoorSeating } = Astro.props;
     {outdoorSeating && <span class="tag">🌿 Outdoor seating</span>}
   </div>
   {description && <p class="desc">{description}</p>}
-  <a class="btn" href={mapUrl} target="_blank" rel="noopener">📍 Open in Maps</a>
+  <a class="btn" href={mapUrl} target="_blank" rel="noopener">📍 Open in Maps</a
+  >
 </article>
 
 <style>
@@ -27,7 +28,9 @@ const { name, mapUrl, description, outdoorSeating } = Astro.props;
     display: flex;
     flex-direction: column;
     gap: 0.7rem;
-    transition: transform 0.18s ease, box-shadow 0.18s ease;
+    transition:
+      transform 0.18s ease,
+      box-shadow 0.18s ease;
   }
   .card:hover {
     transform: translateY(-2px);

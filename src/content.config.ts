@@ -34,7 +34,7 @@ const activities = defineCollection({
       z.object({
         name: z.string(),
         links: z.array(z.object({ label: z.string(), url: z.string().url() })),
-      })
+      }),
     ),
   }),
 });

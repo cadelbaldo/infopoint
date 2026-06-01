@@ -28,7 +28,12 @@ const { id, category, image, items } = Astro.props;
             <span class="item-name">{item.name}</span>
             <span class="item-links">
               {item.links.map((l) => (
-                <a class="btn-ghost btn" href={l.url} target="_blank" rel="noopener">
+                <a
+                  class="btn-ghost btn"
+                  href={l.url}
+                  target="_blank"
+                  rel="noopener"
+                >
                   {l.label}
                 </a>
               ))}
