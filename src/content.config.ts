@@ -1,4 +1,5 @@
-import { defineCollection, z } from 'astro:content';
+import { defineCollection } from 'astro:content';
+import { z } from 'astro:schema';
 import { file } from 'astro/loaders';
 
 // Restaurants and wineries are simple lists grouped by area.
