@@ -163,18 +163,35 @@ img {
   color: var(--accent-strong);
 }
 
-/* Scroll-reveal fade-ups -------------------------------------- */
-/* Hidden state only when JS is available (.js) and motion is welcome,
-   so content is never stuck invisible without JS or with reduced motion. */
+/* Page-load fade-in -------------------------------------------- */
+/* The whole page fades in once on load (all at once, not on scroll).
+   Pure CSS, so it needs no JS and is skipped under reduced motion.
+   Note: opacity on <body> is safe for the sticky header; the rise
+   is applied to <main> only (not an ancestor of the sticky header). */
 @media (prefers-reduced-motion: no-preference) {
-  .js :is(.hero, .home-card, .card, .activity) {
-    opacity: 0;
-    transform: translateY(16px);
-    transition:
-      opacity 0.7s ease,
-      transform 0.7s ease;
+  body {
+    animation: page-fade-in 0.6s ease both;
   }
-  .js :is(.hero, .home-card, .card, .activity).is-visible {
+  main {
+    animation: page-rise-in 0.7s ease both;
+  }
+}
+
+@keyframes page-fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes page-rise-in {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
     opacity: 1;
     transform: none;
   }
