@@ -1,0 +1,163 @@
+# Restaurants near Ca del Baldo, grouped by area (caprino | spiazzi).
+# Each entry needs a unique `id` for the Astro content loader.
+
+- id: gaon
+  name: Restaurant / Pizzeria Gaon
+  area: caprino
+  mapUrl: https://maps.app.goo.gl/C36LyHM8jdPfKnnp6
+  description: "Informal and easy trattoria 1 km from Ca del Baldo. Specialties: noodles, grilled meat, pizza."
+  outdoorSeating: true
+
+- id: nuova-marconi
+  name: Restaurant / Pizzeria Nuova Marconi
+  area: caprino
+  mapUrl: https://maps.app.goo.gl/msMBE5YbTYHvvFy38
+  description: "Informal and easy pizzeria 1 km from Ca del Baldo. Specialty: pizza."
+  outdoorSeating: true
+
+- id: athena
+  name: Restaurant / Pizzeria Athena
+  area: caprino
+  mapUrl: https://maps.app.goo.gl/uCgAoNExyj5WyguL9
+  description: "Nice and informal, 800 m from Ca del Baldo. Specialties: noodles, salads, meat, pizza."
+  outdoorSeating: true
+
+- id: alle-querce
+  name: Restaurant / Pizzeria Alle Querce
+  area: caprino
+  mapUrl: https://maps.app.goo.gl/c2AzmcqfbPZcq9Z77
+  description: "Informal pizzeria 2 km from Ca del Baldo. Specialties: noodles, fish, pizza, salads."
+  outdoorSeating: true
+
+- id: al-frantoio
+  name: Restaurant Al Frantoio
+  area: caprino
+  mapUrl: https://maps.app.goo.gl/zZL3vJdD7uNcjyx58
+  description: "Typical and elegant restaurant 3.5 km from Ca del Baldo. Specialties: noodles, rice, fish, meat, Venetian cuisine, wines."
+  outdoorSeating: true
+
+- id: villa-cariola
+  name: Restaurant Villa Cariola
+  area: caprino
+  mapUrl: https://maps.app.goo.gl/SHrvonXjtkdPiFae9
+  description: "Elegant and charming restaurant in a 17th-century villa, 2 km from Ca del Baldo. Specialty: fine cuisine."
+  outdoorSeating: false
+
+- id: san-marco
+  name: Restaurant San Marco
+  area: caprino
+  mapUrl: https://maps.app.goo.gl/G5YtBUcQ5PUfXAq99
+  description: "Elegant restaurant in the center of Caprino. Specialties: noodles, fish, soup. Outdoor dining available — booking recommended."
+  outdoorSeating: true
+
+- id: al-centrale
+  name: Restaurant Al Centrale
+  area: caprino
+  mapUrl: https://maps.app.goo.gl/A8CH87NE5qf993F38
+  description: "Typical, long-established restaurant in the center of Caprino. Specialties: noodles, grilled meat, Venetian cuisine, wines."
+  outdoorSeating: true
+
+- id: miramonte
+  name: Pizzeria / Hamburger MiraMonte
+  area: caprino
+  mapUrl: https://maps.app.goo.gl/jYq68FwzJE2s5THaA
+  description: "Informal and easy pizzeria 4 km from Ca del Baldo. Specialties: pizza, hamburgers, salads, vegan food."
+  outdoorSeating: true
+
+- id: cima-11
+  name: Restaurant Cima 11
+  area: caprino
+  mapUrl: https://maps.app.goo.gl/Nc7e48Hdxo7UTd8t6
+  description: "Informal and easy trattoria 5 km from Ca del Baldo. Specialties: noodles, grilled meat."
+  outdoorSeating: false
+
+- id: al-vecchio-forno
+  name: Restaurant Al Vecchio Forno
+  area: caprino
+  mapUrl: https://maps.app.goo.gl/dR5d6e5Ziyg5NLTv6
+  description: "Elegant restaurant and trattoria 3 km from Ca del Baldo. Specialties: noodles, meat, pizza, Venetian cuisine."
+  outdoorSeating: false
+
+- id: allitalia
+  name: Restaurant Trattoria all'Italia
+  area: spiazzi
+  mapUrl: https://maps.app.goo.gl/tqNCLPtSfzXP6U6u7
+  description: "Informal restaurant in Spiazzi serving local specialties."
+  outdoorSeating: true
+
+- id: parc-hotel-san-pietro
+  name: Restaurant Parc Hotel San Pietro
+  area: spiazzi
+  mapUrl: https://maps.app.goo.gl/x9xXrhuMw3gje75F6
+  description: "Cosy restaurant with refined cuisine in a distinctively furnished setting."
+  outdoorSeating: false
+
+- id: la-lanterna
+  name: Pizzeria / Restaurant La Lanterna
+  area: spiazzi
+  mapUrl: https://maps.app.goo.gl/Nv6K9wXsLtnv89Yj8
+  description: "Informal pizzeria and restaurant in a distinctively furnished setting, in the center of Spiazzi."
+  outdoorSeating: false
+
+- id: le-tavernette-del-baldo
+  name: Restaurant Le Tavernette del Baldo
+  area: spiazzi
+  mapUrl: https://maps.app.goo.gl/AuNEro76xmw6DC4q6
+  description: "Cosy and easy restaurant in Spiazzi with a typical menu."
+  outdoorSeating: false
+
+- id: locanda-tre-vie
+  name: Locanda Tre Vie
+  area: spiazzi
+  mapUrl: https://maps.app.goo.gl/386mUEVVQnAJJFPd7
+  description: "Typical restaurant in Spiazzi with a breathtaking view."
+  outdoorSeating: true
+
+- id: flower
+  name: Trattoria Pizzeria Flower
+  area: spiazzi
+  mapUrl: https://maps.app.goo.gl/TwtmHXPaxwUutKeVA
+  description: "Easy-going restaurant in Spiazzi with a typical menu."
+  outdoorSeating: true
+
+- id: la-baita
+  name: Restaurant La Baita
+  area: spiazzi
+  mapUrl: https://maps.app.goo.gl/SVCy827wXh3kH8Hr9
+  description: "Informal, easy open-air restaurant 10 km from Ca del Baldo. Specialties: noodles, grilled meat, pizza."
+  outdoorSeating: true
+
+- id: speranza
+  name: Trattoria Speranza
+  area: spiazzi
+  mapUrl: https://maps.app.goo.gl/mdQa97ztGV5bvSeo6
+  description: "Central restaurant in Spiazzi. Specialty: local dishes."
+  outdoorSeating: true
+
+- id: al-cacciatore
+  name: Restaurant Al Cacciatore
+  area: spiazzi
+  mapUrl: https://maps.app.goo.gl/2UtHdfFCHPXYzQ289
+  description: "Nice restaurant 6 km from Spiazzi serving typical mountain food."
+  outdoorSeating: true
+
+- id: malga-ime
+  name: Agriturismo Malga Ime
+  area: spiazzi
+  mapUrl: https://maps.app.goo.gl/ZoxvHwUqTcCARoWE7
+  description: "Informal and easy agriturismo surrounded by mountains, 6 km from Spiazzi. Typical mountain food."
+  outdoorSeating: true
+
+- id: bar-le-cime
+  name: Bar Le Cime
+  area: spiazzi
+  mapUrl: https://maps.app.goo.gl/wDcNnVMDv7UsGyAM8
+  description: "Cute, well-kept bar for a quick snack or aperitif."
+  outdoorSeating: false
+
+- id: chalet-novezza
+  name: Chalet Novezza
+  area: spiazzi
+  mapUrl: https://maps.app.goo.gl/fqiWhiHHUySue3Dp7
+  description: "Chalet in the middle of the mountains, 10 km from Spiazzi. Ideal for a break or lunch after trekking."
+  outdoorSeating: true

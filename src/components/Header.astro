@@ -1,0 +1,108 @@
+---
+import { Image } from 'astro:assets';
+import logoCadelbaldo from '../assets/images/logo.png';
+import logoDbg from '../assets/images/logo_dbg.jpg';
+import { nav } from '../lib/links';
+
+const { pathname } = Astro.url;
+const isActive = (href: string) =>
+  href.replace(/\/$/, '') === pathname.replace(/\/$/, '');
+---
+
+<header class="site-header">
+  <div class="brand container">
+    <a href="https://www.cadelbaldo.com" aria-label="Ca del Baldo">
+      <Image src={logoCadelbaldo} alt="Ca del Baldo logo" width={120} height={120} />
+    </a>
+    <a href="https://www.dimoredelbaldogarda.com" aria-label="Dimore del Baldo Garda">
+      <Image src={logoDbg} alt="Dimore del Baldo Garda logo" width={120} height={120} />
+    </a>
+  </div>
+  <nav class="site-nav" aria-label="Main">
+    <ul>
+      {
+        nav.map((item) => (
+          <li>
+            <a href={item.href} aria-current={isActive(item.href) ? 'page' : undefined}>
+              {item.label}
+            </a>
+          </li>
+        ))
+      }
+    </ul>
+  </nav>
+</header>
+
+<style>
+  .site-header {
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    background: color-mix(in srgb, var(--bg) 88%, transparent);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--border);
+    padding-top: 0.75rem;
+  }
+
+  .brand {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1.25rem;
+  }
+
+  .brand img {
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2.5px solid var(--amber);
+    box-shadow: var(--shadow-soft);
+    transition: transform 0.2s ease;
+  }
+  .brand a:hover img {
+    transform: scale(1.05);
+  }
+
+  .site-nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 0.25rem 0.5rem;
+    padding: 0.6rem 0.5rem;
+  }
+
+  .site-nav a {
+    display: inline-block;
+    padding: 0.4rem 0.85rem;
+    border-radius: 999px;
+    font-weight: 700;
+    font-size: 0.95rem;
+    color: var(--ink-soft);
+  }
+  .site-nav a:hover {
+    color: var(--accent-strong);
+    background: color-mix(in srgb, var(--accent) 10%, transparent);
+  }
+  .site-nav a[aria-current='page'] {
+    color: #fff;
+    background: var(--accent);
+  }
+
+  @media (prefers-color-scheme: dark) {
+    .site-nav a[aria-current='page'] {
+      color: #2a1d14;
+    }
+  }
+
+  @media (min-width: 600px) {
+    .brand img {
+      width: 68px;
+      height: 68px;
+    }
+    .site-nav a {
+      font-size: 1rem;
+    }
+  }
+</style>

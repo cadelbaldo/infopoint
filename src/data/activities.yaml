@@ -1,0 +1,144 @@
+# Activities around Lake Garda, grouped into ordered categories.
+# `image` is a filename in src/assets/images/activities/.
+
+- id: beaches
+  order: 1
+  category: Beaches
+  image: spiaggia.jpg
+  items:
+    - name: Bardolino — free
+      links: [{ label: Map, url: https://goo.gl/maps/d9FVbkaUFb684V8n7 }]
+    - name: Garda — free
+      links: [{ label: Map, url: https://goo.gl/maps/rN3stcZ9cT7WKwT88 }]
+    - name: Garda — entrance fee
+      links: [{ label: Map, url: https://goo.gl/maps/Mtz7WfC7U3MXdj8V9 }]
+    - name: Torri del Benaco — free
+      links: [{ label: Map, url: https://goo.gl/maps/CEU7f75rUBVdQF1b9 }]
+    - name: Malcesine — free
+      links: [{ label: Map, url: https://goo.gl/maps/uy7afRS1FMmvmUmz8 }]
+    - name: Malcesine — free but small
+      links: [{ label: Map, url: https://goo.gl/maps/fdfer1z8QQsqtDWx7 }]
+    - name: Riva del Garda — free
+      links: [{ label: Map, url: https://goo.gl/maps/ZDJZc1qDGduh4y1FA }]
+    - name: Limone sul Garda — free
+      links: [{ label: Map, url: https://goo.gl/maps/iFvU7iiZRKnLFdTg9 }]
+    - name: Sirmione — free but small
+      links: [{ label: Map, url: https://goo.gl/maps/s3BawiD9RHMotMVg8 }]
+    - name: Cisano — free
+      links: [{ label: Map, url: https://goo.gl/maps/EH26asPDWukLkPDx7 }]
+
+- id: excursions
+  order: 2
+  category: Recommended excursions
+  image: funivia.png
+  items:
+    - name: Baldo Cableways
+      links: [{ label: Website, url: https://www.funiviedelbaldo.it }]
+    - name: Navigation on Garda Lake
+      links: [{ label: Website, url: https://www.navigazionelaghi.it }]
+    - name: 360 Garda Life
+      links: [{ label: Website, url: https://www.360gardalife.com }]
+    - name: Garda Island
+      links: [{ label: Website, url: https://www.isoladelgarda.com/lakegarda/The-Island.html }]
+    - name: Venezia
+      links: [{ label: Website, url: http://www.turismovenezia.it }]
+    - name: Mantova
+      links: [{ label: Website, url: http://www.turismo.mantova.it/ }]
+    - name: Strada del Vino Valpolicella
+      links: [{ label: Website, url: https://www.stradadelvinovalpolicella.it }]
+    - name: San Giorgio di Valpolicella
+      links: [{ label: Website, url: http://www.sangiorgiodivalpolicella.it }]
+    - name: Parco delle Cascate
+      links: [{ label: Website, url: https://www.parcodellecascate.it }]
+    - name: Hut Ime
+      links: [{ label: Website, url: http://www.agriturismomalgaime.it }]
+    - name: Hut Pralongo
+      links: [{ label: Website, url: https://www.facebook.com/malgapralongo }]
+
+- id: parks
+  order: 3
+  category: Thematic parks
+  image: parchi.png
+  items:
+    - name: Gardaland
+      links: [{ label: Website, url: https://www.gardaland.it }]
+    - name: CanevaWorld
+      links: [{ label: Website, url: https://www.canevaworld.it }]
+    - name: Parco Sigurtà
+      links: [{ label: Website, url: https://www.sigurta.it }]
+    - name: Parco Natura Viva
+      links: [{ label: Website, url: https://www.parconaturaviva.it }]
+
+- id: lake
+  order: 4
+  category: Activities on the Garda Lake
+  image: ciclo.png
+  items:
+    - name: Boat rental in Brenzone
+      links: [{ label: Website, url: https://www.boatrent-tredicuori.it }]
+    - name: Cycling
+      links: [{ label: Website, url: https://www.piste-ciclabili.com/provincia-verona }]
+    - name: Windsurf
+      links:
+        - { label: Surf Segnana, url: https://www.surfsegnana.it }
+        - { label: Vasco Renna, url: http://www.vascorenna.com }
+    - name: Equipe Natura
+      links: [{ label: Website, url: http://www.equipenatura.it }]
+    - name: Xmountain
+      links: [{ label: Website, url: https://www.xmountain.it }]
+    - name: Paragliding
+      links: [{ label: Website, url: https://www.tandem-garda.com }]
+
+- id: spa
+  order: 5
+  category: Spa
+  image: terme.png
+  items:
+    - name: Aquardens
+      links: [{ label: Website, url: https://www.aquardens.it }]
+    - name: Gardacqua
+      links: [{ label: Website, url: http://www.gardacqua.eu }]
+    - name: Thermal spas on Lake Garda
+      links: [{ label: Website, url: https://www.benesserelagodigarda.com/it/centri-termali-benessere-lago-di-garda }]
+    - name: Villa dei Cedri
+      links: [{ label: Website, url: https://www.villadeicedri.it }]
+
+- id: museums
+  order: 6
+  category: Museums
+  image: museo.png
+  items:
+    - name: Museo del Vino
+      links: [{ label: Website, url: https://www.museodelvino.it }]
+    - name: Museo dell'Olio
+      links: [{ label: Website, url: https://www.museum.it }]
+    - name: Visitare Malcesine
+      links: [{ label: Website, url: https://www.visitmalcesine.com/it/museo-storia-naturale-monte-baldo-garda-castello-scaligero-malcesine/60 }]
+    - name: Museo Fossili di Bolca
+      links: [{ label: Website, url: https://www.museofossilibolca.eu }]
+    - name: Museo di Castelvecchio
+      links: [{ label: Website, url: https://museodicastelvecchio.comune.verona.it/nqcontent.cfm?a_id=42545 }]
+    - name: Museo Teatro Romano di Verona
+      links: [{ label: Website, url: https://museoarcheologico.comune.verona.it/nqcontent.cfm?a_id=42704 }]
+
+- id: territory
+  order: 7
+  category: Territory
+  image: lakegarda.jpg
+  items:
+    - name: Caprino Veronese
+      links: [{ label: Website, url: http://caprinoveronese.it/ }]
+    - name: VisitGarda
+      links: [{ label: Website, url: https://www.visitgarda.com }]
+    - name: Veneto
+      links: [{ label: Website, url: https://www.magicoveneto.it }]
+    - name: Verona
+      links: [{ label: Website, url: http://www.turismoverona.eu }]
+
+- id: arena
+  order: 8
+  category: Arena Opera Festival
+  image: arena.jpg
+  items:
+    - name: Arena di Verona
+      links: [{ label: Website, url: https://www.arena.it }]

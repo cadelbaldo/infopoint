@@ -1,0 +1,173 @@
+/* ============================================================
+   Ca del Baldo info-point — warm & cozy design tokens
+   Mobile-first: base styles target small screens, then scale up.
+   ============================================================ */
+
+:root {
+  /* Warm light palette */
+  --bg: #fff6e5;
+  --bg-grad-1: #fff8ea;
+  --bg-grad-2: #fdecc9;
+  --surface: #fdeac1;
+  --surface-2: #fff3d9;
+  --ink: #5b4636;
+  --ink-soft: #8a7158;
+  --heading: #8a5a38;
+  --accent: #d47a56;
+  --accent-strong: #b65d43;
+  --amber: #f2a365;
+  --border: rgba(138, 90, 56, 0.16);
+  --shadow: 0 8px 24px rgba(122, 78, 44, 0.12);
+  --shadow-soft: 0 2px 10px rgba(122, 78, 44, 0.10);
+
+  --radius: 18px;
+  --radius-lg: 26px;
+  --maxw: 720px;
+  --space: clamp(1rem, 4vw, 1.5rem);
+
+  --font-display: 'Fraunces', Georgia, 'Times New Roman', serif;
+  --font-body: 'Nunito Sans', system-ui, -apple-system, sans-serif;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #1f1b18;
+    --bg-grad-1: #241f1b;
+    --bg-grad-2: #1a1613;
+    --surface: #2c2622;
+    --surface-2: #332b25;
+    --ink: #ece3d8;
+    --ink-soft: #c2b3a3;
+    --heading: #f2a365;
+    --accent: #f0a07e;
+    --accent-strong: #f2b894;
+    --amber: #f2a365;
+    --border: rgba(242, 163, 101, 0.18);
+    --shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+    --shadow-soft: 0 2px 10px rgba(0, 0, 0, 0.35);
+  }
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+  /* offset smooth-scroll anchors so they clear the sticky header + section nav */
+  scroll-padding-top: 11.5rem;
+}
+
+body {
+  font-family: var(--font-body);
+  color: var(--ink);
+  line-height: 1.65;
+  background-color: var(--bg);
+  background-image: radial-gradient(
+    120% 80% at 50% 0%,
+    var(--bg-grad-1) 0%,
+    var(--bg-grad-2) 100%
+  );
+  background-attachment: fixed;
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-display);
+  color: var(--heading);
+  line-height: 1.15;
+  font-weight: 600;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+a:hover {
+  color: var(--accent-strong);
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* Layout helpers ------------------------------------------------ */
+.container {
+  width: 100%;
+  max-width: var(--maxw);
+  margin: 0 auto;
+  padding-inline: var(--space);
+}
+
+.page {
+  padding-block: clamp(1.5rem, 6vw, 2.5rem) clamp(3rem, 10vw, 5rem);
+}
+
+.section-title {
+  font-size: clamp(1.6rem, 6vw, 2.2rem);
+  text-align: center;
+  margin-block: 2.5rem 1.25rem;
+  scroll-margin-top: 7.5rem;
+}
+.section-title:first-of-type {
+  margin-top: 1rem;
+}
+
+/* Buttons / link pills ------------------------------------------ */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4em;
+  min-height: 44px;
+  padding: 0.55rem 1rem;
+  border-radius: 999px;
+  background: var(--accent);
+  color: #fff;
+  font-weight: 700;
+  font-size: 0.95rem;
+  box-shadow: var(--shadow-soft);
+  transition: transform 0.15s ease, background 0.2s ease;
+}
+.btn:hover {
+  background: var(--accent-strong);
+  color: #fff;
+  transform: translateY(-1px);
+}
+@media (prefers-color-scheme: dark) {
+  .btn {
+    color: #2a1d14;
+  }
+  .btn:hover {
+    color: #2a1d14;
+  }
+}
+
+.btn-ghost {
+  background: transparent;
+  color: var(--accent);
+  border: 1.5px solid var(--border);
+  box-shadow: none;
+}
+.btn-ghost:hover {
+  background: color-mix(in srgb, var(--accent) 12%, transparent);
+  color: var(--accent-strong);
+}
+
+/* Accessibility: respect reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  * {
+    transition: none !important;
+  }
+}
