@@ -1,0 +1,46 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import SectionNav from '../components/SectionNav.astro';
+import PlaceCard from '../components/PlaceCard.astro';
+
+const all = await getCollection('wineries');
+const areas = [
+  { id: 'garda', label: 'Garda Lake 🍷', heading: 'Around Lake Garda' },
+  { id: 'valpolicella', label: 'Valpolicella 🍷', heading: 'Around Valpolicella' },
+] as const;
+---
+
+<BaseLayout title="Wine Tasting — Ca del Baldo Info Point">
+  <SectionNav sections={areas.map(({ id, label }) => ({ id, label }))} />
+  <div class="page container">
+    {
+      areas.map((area) => (
+        <section aria-labelledby={`${area.id}-title`}>
+          <h2 id={area.id} class="section-title">
+            {area.heading}
+          </h2>
+          <div class="grid">
+            {all
+              .filter((w) => w.data.area === area.id)
+              .map((w) => (
+                <PlaceCard name={w.data.name} mapUrl={w.data.mapUrl} />
+              ))}
+          </div>
+        </section>
+      ))
+    }
+  </div>
+</BaseLayout>
+
+<style>
+  .grid {
+    display: grid;
+    gap: 1rem;
+  }
+  @media (min-width: 720px) {
+    .grid {
+      grid-template-columns: 1fr 1fr;
+    }
+  }
+</style>

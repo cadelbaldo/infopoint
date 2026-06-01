@@ -1,0 +1,56 @@
+# Wineries for tastings, grouped by area (garda | valpolicella).
+
+- id: vinicio-bronzo
+  name: Cantina Vinicio Bronzo
+  area: garda
+  mapUrl: https://maps.app.goo.gl/u6CvvURkUjDRVSHKA
+
+- id: monte-zovo
+  name: Azienda Agricola Monte Zovo
+  area: garda
+  mapUrl: https://maps.app.goo.gl/EeotwL7XgRGPSbPp9
+
+- id: gentili
+  name: Cantina Gentili
+  area: garda
+  mapUrl: https://maps.app.goo.gl/YaZK9ZhH9N8ARsSb6
+
+- id: la-presa
+  name: Tenuta La Presa
+  area: garda
+  mapUrl: https://maps.app.goo.gl/U1A6e1pJFj8t5dRh9
+
+- id: villa-calicantus
+  name: Villa Calicantus
+  area: garda
+  mapUrl: https://maps.app.goo.gl/7Uz5PF4tVhjY6tWc9
+
+- id: zeni
+  name: Cantina F.lli Zeni
+  area: garda
+  mapUrl: https://maps.app.goo.gl/1962eRRkYmhdAF1JA
+
+- id: guerrieri-rizzardi
+  name: Cantina Guerrieri Rizzardi
+  area: garda
+  mapUrl: https://maps.app.goo.gl/QSLBu3J5fRKZw8zE7
+
+- id: lenotti
+  name: Cantina Lenotti
+  area: garda
+  mapUrl: https://maps.app.goo.gl/GoHsMKadNWXHWVM38
+
+- id: enoteca-masi
+  name: Enoteca Masi
+  area: valpolicella
+  mapUrl: https://maps.app.goo.gl/JNsdisqsSkSgWGG18
+
+- id: amarone-brunelli
+  name: Amarone Brunelli
+  area: valpolicella
+  mapUrl: https://maps.app.goo.gl/8mQWDtn8B5aRjY2E7
+
+- id: nicolis
+  name: Nicolis Winery
+  area: valpolicella
+  mapUrl: https://maps.app.goo.gl/MqjJtiGFvQHS1wv56

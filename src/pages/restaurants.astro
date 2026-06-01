@@ -1,0 +1,51 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import SectionNav from '../components/SectionNav.astro';
+import PlaceCard from '../components/PlaceCard.astro';
+
+const all = await getCollection('restaurants');
+const areas = [
+  { id: 'caprino', label: 'Caprino 🍽️', heading: 'Restaurants around Caprino' },
+  { id: 'spiazzi', label: 'Spiazzi 🍽️', heading: 'Restaurants around Spiazzi' },
+] as const;
+---
+
+<BaseLayout title="Restaurants — Ca del Baldo Info Point">
+  <SectionNav sections={areas.map(({ id, label }) => ({ id, label }))} />
+  <div class="page container">
+    {
+      areas.map((area) => (
+        <section aria-labelledby={`${area.id}-title`}>
+          <h2 id={area.id} class="section-title">
+            {area.heading}
+          </h2>
+          <div class="grid">
+            {all
+              .filter((r) => r.data.area === area.id)
+              .map((r) => (
+                <PlaceCard
+                  name={r.data.name}
+                  mapUrl={r.data.mapUrl}
+                  description={r.data.description}
+                  outdoorSeating={r.data.outdoorSeating}
+                />
+              ))}
+          </div>
+        </section>
+      ))
+    }
+  </div>
+</BaseLayout>
+
+<style>
+  .grid {
+    display: grid;
+    gap: 1rem;
+  }
+  @media (min-width: 720px) {
+    .grid {
+      grid-template-columns: 1fr 1fr;
+    }
+  }
+</style>
