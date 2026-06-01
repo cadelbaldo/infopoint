@@ -29,8 +29,8 @@ const cards = [
     <p class="eyebrow">Lake Garda · Monte Baldo</p>
     <h1>Welcome to your<br /><span>cozy corner</span> of Lake Garda</h1>
     <p class="lead">
-      A handpicked guide to the best places to eat, explore and taste around
-      Ca del Baldo. Tap a card below to get started.
+      A handpicked guide to the best places to eat, explore and taste around Ca
+      del Baldo. Tap a card below to get started.
     </p>
   </section>
 
@@ -45,7 +45,9 @@ const cards = [
             <span class="card-title">{c.title}</span>
             <span class="card-blurb">{c.blurb}</span>
           </span>
-          <span class="arrow" aria-hidden="true">→</span>
+          <span class="arrow" aria-hidden="true">
+            →
+          </span>
         </a>
       ))
     }
@@ -96,7 +98,9 @@ const cards = [
     border-radius: var(--radius-lg);
     box-shadow: var(--shadow-soft);
     color: var(--ink);
-    transition: transform 0.18s ease, box-shadow 0.18s ease;
+    transition:
+      transform 0.18s ease,
+      box-shadow 0.18s ease;
   }
   .home-card:hover {
     transform: translateY(-3px);

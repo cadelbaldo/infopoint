@@ -7,7 +7,11 @@ import PlaceCard from '../components/PlaceCard.astro';
 const all = await getCollection('wineries');
 const areas = [
   { id: 'garda', label: 'Garda Lake 🍷', heading: 'Around Lake Garda' },
-  { id: 'valpolicella', label: 'Valpolicella 🍷', heading: 'Around Valpolicella' },
+  {
+    id: 'valpolicella',
+    label: 'Valpolicella 🍷',
+    heading: 'Around Valpolicella',
+  },
 ] as const;
 ---
 

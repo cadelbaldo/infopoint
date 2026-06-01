@@ -12,10 +12,23 @@ const isActive = (href: string) =>
 <header class="site-header">
   <div class="brand container">
     <a href="https://www.cadelbaldo.com" aria-label="Ca del Baldo">
-      <Image src={logoCadelbaldo} alt="Ca del Baldo logo" width={120} height={120} />
+      <Image
+        src={logoCadelbaldo}
+        alt="Ca del Baldo logo"
+        width={120}
+        height={120}
+      />
     </a>
-    <a href="https://www.dimoredelbaldogarda.com" aria-label="Dimore del Baldo Garda">
-      <Image src={logoDbg} alt="Dimore del Baldo Garda logo" width={120} height={120} />
+    <a
+      href="https://www.dimoredelbaldogarda.com"
+      aria-label="Dimore del Baldo Garda"
+    >
+      <Image
+        src={logoDbg}
+        alt="Dimore del Baldo Garda logo"
+        width={120}
+        height={120}
+      />
     </a>
   </div>
   <nav class="site-nav" aria-label="Main">
@@ -23,7 +36,10 @@ const isActive = (href: string) =>
       {
         nav.map((item) => (
           <li>
-            <a href={item.href} aria-current={isActive(item.href) ? 'page' : undefined}>
+            <a
+              href={item.href}
+              aria-current={isActive(item.href) ? 'page' : undefined}
+            >
               {item.label}
             </a>
           </li>

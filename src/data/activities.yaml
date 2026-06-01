@@ -39,7 +39,13 @@
     - name: 360 Garda Life
       links: [{ label: Website, url: https://www.360gardalife.com }]
     - name: Garda Island
-      links: [{ label: Website, url: https://www.isoladelgarda.com/lakegarda/The-Island.html }]
+      links:
+        [
+          {
+            label: Website,
+            url: https://www.isoladelgarda.com/lakegarda/The-Island.html,
+          },
+        ]
     - name: Venezia
       links: [{ label: Website, url: http://www.turismovenezia.it }]
     - name: Mantova
@@ -77,7 +83,13 @@
     - name: Boat rental in Brenzone
       links: [{ label: Website, url: https://www.boatrent-tredicuori.it }]
     - name: Cycling
-      links: [{ label: Website, url: https://www.piste-ciclabili.com/provincia-verona }]
+      links:
+        [
+          {
+            label: Website,
+            url: https://www.piste-ciclabili.com/provincia-verona,
+          },
+        ]
     - name: Windsurf
       links:
         - { label: Surf Segnana, url: https://www.surfsegnana.it }
@@ -99,7 +111,13 @@
     - name: Gardacqua
       links: [{ label: Website, url: http://www.gardacqua.eu }]
     - name: Thermal spas on Lake Garda
-      links: [{ label: Website, url: https://www.benesserelagodigarda.com/it/centri-termali-benessere-lago-di-garda }]
+      links:
+        [
+          {
+            label: Website,
+            url: https://www.benesserelagodigarda.com/it/centri-termali-benessere-lago-di-garda,
+          },
+        ]
     - name: Villa dei Cedri
       links: [{ label: Website, url: https://www.villadeicedri.it }]
 
@@ -113,13 +131,31 @@
     - name: Museo dell'Olio
       links: [{ label: Website, url: https://www.museum.it }]
     - name: Visitare Malcesine
-      links: [{ label: Website, url: https://www.visitmalcesine.com/it/museo-storia-naturale-monte-baldo-garda-castello-scaligero-malcesine/60 }]
+      links:
+        [
+          {
+            label: Website,
+            url: https://www.visitmalcesine.com/it/museo-storia-naturale-monte-baldo-garda-castello-scaligero-malcesine/60,
+          },
+        ]
     - name: Museo Fossili di Bolca
       links: [{ label: Website, url: https://www.museofossilibolca.eu }]
     - name: Museo di Castelvecchio
-      links: [{ label: Website, url: https://museodicastelvecchio.comune.verona.it/nqcontent.cfm?a_id=42545 }]
+      links:
+        [
+          {
+            label: Website,
+            url: https://museodicastelvecchio.comune.verona.it/nqcontent.cfm?a_id=42545,
+          },
+        ]
     - name: Museo Teatro Romano di Verona
-      links: [{ label: Website, url: https://museoarcheologico.comune.verona.it/nqcontent.cfm?a_id=42704 }]
+      links:
+        [
+          {
+            label: Website,
+            url: https://museoarcheologico.comune.verona.it/nqcontent.cfm?a_id=42704,
+          },
+        ]
 
 - id: territory
   order: 7
