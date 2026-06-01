@@ -36,3 +36,12 @@ and publishes it to GitHub Pages.
 
 > One-time setup: in the repo, go to **Settings → Pages → Build and deployment →
 > Source** and select **GitHub Actions**.
+
+## License
+
+Copyright © 2026 cadelbaldo.
+
+Licensed under the **GNU Affero General Public License v3.0 or later**
+([AGPL-3.0-or-later](LICENSE)). You are free to use, study, share and modify
+this site, but any distributed or network-hosted version — including
+modifications — must remain open source under the same license.
