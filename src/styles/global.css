@@ -163,6 +163,23 @@ img {
   color: var(--accent-strong);
 }
 
+/* Scroll-reveal fade-ups -------------------------------------- */
+/* Hidden state only when JS is available (.js) and motion is welcome,
+   so content is never stuck invisible without JS or with reduced motion. */
+@media (prefers-reduced-motion: no-preference) {
+  .js :is(.hero, .home-card, .card, .activity) {
+    opacity: 0;
+    transform: translateY(16px);
+    transition:
+      opacity 0.7s ease,
+      transform 0.7s ease;
+  }
+  .js :is(.hero, .home-card, .card, .activity).is-visible {
+    opacity: 1;
+    transform: none;
+  }
+}
+
 /* Accessibility: respect reduced motion */
 @media (prefers-reduced-motion: reduce) {
   html {
