@@ -1,6 +1,5 @@
 ---
 import CategoryIcon from './CategoryIcon.astro';
-import { formatTravel, type Travel } from '../lib/travel';
 
 interface Props {
   id: string;
@@ -9,7 +8,6 @@ interface Props {
     name: string;
     links: { label: string; url: string }[];
     description?: string;
-    travel?: Travel;
   }[];
 }
 const { id, category, items } = Astro.props;
@@ -28,12 +26,6 @@ const { id, category, items } = Astro.props;
             <span class="item-name">{item.name}</span>
             {item.description && (
               <span class="item-desc">{item.description}</span>
-            )}
-            {item.travel && (
-              <span class="item-travel">
-                <span class="visually-hidden">From Ca' del Baldo: </span>
-                {formatTravel(item.travel)}
-              </span>
             )}
           </div>
           <span class="item-links">
@@ -98,15 +90,10 @@ const { id, category, items } = Astro.props;
     color: var(--ink);
   }
 
-  .item-desc,
-  .item-travel {
+  .item-desc {
     font-size: 0.86rem;
     color: var(--ink-soft);
     line-height: 1.4;
-  }
-
-  .item-travel {
-    font-weight: 700;
   }
 
   .item-links {

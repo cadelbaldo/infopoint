@@ -2,11 +2,15 @@ import { defineCollection } from 'astro:content';
 import { z } from 'astro/zod';
 import { file } from 'astro/loaders';
 
-const travel = z.object({
-  mode: z.enum(['walk', 'drive']),
-  minutes: z.number().int().positive(),
-  distanceKm: z.number().positive(),
-});
+// Hidden from the UI: this site is shared by two properties, so a single
+// origin would mislead guests. Kept for potential future multi-property use.
+const travel = z
+  .object({
+    mode: z.enum(['walk', 'drive']),
+    minutes: z.number().int().positive(),
+    distanceKm: z.number().positive(),
+  })
+  .optional();
 
 // Restaurants and wineries are simple lists grouped by area.
 const restaurants = defineCollection({
@@ -49,7 +53,7 @@ const activities = defineCollection({
         name: z.string(),
         links: z.array(z.object({ label: z.string(), url: z.url() })),
         description: z.string().optional(),
-        travel: travel.optional(),
+        travel,
       }),
     ),
   }),

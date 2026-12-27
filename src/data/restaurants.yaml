@@ -1,7 +1,8 @@
 # Restaurants near Ca del Baldo, grouped by area (caprino | spiazzi).
 # Each entry needs a unique `id` for the Astro content loader.
 # Within each area: walkable places first (by walking time), then driving
-# places by driving time. Travel is measured from Ca' del Baldo.
+# places by driving time. Travel is measured from Ca' del Baldo and hidden
+# from the site, which is shared by two properties.
 
 - id: san-marco
   name: Restaurant San Marco

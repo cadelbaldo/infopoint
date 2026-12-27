@@ -1,6 +1,7 @@
 # Activities around Lake Garda, grouped into ordered categories.
 # Each category's icon is mapped by `id` in src/components/CategoryIcon.astro.
-# Travel is measured from Ca' del Baldo. Beaches keep coastal order.
+# Travel is measured from Ca' del Baldo and hidden from the site, which is
+# shared by two properties. Beaches keep coastal order.
 
 - id: beaches
   order: 1

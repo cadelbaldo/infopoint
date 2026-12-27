@@ -1,5 +1,6 @@
 # Wineries for tastings, grouped by area (garda | valpolicella).
 # Within each area, entries are sorted by driving time from Ca' del Baldo.
+# Travel is hidden from the site, which is shared by two properties.
 
 - id: vinicio-bronzo
   name: Cantina Vinicio Bronzo
