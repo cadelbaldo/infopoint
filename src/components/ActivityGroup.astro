@@ -9,7 +9,7 @@ interface Props {
 const { id, category, items } = Astro.props;
 ---
 
-<section class="activity" id={id} aria-labelledby={`${id}-title`}>
+<section id={id} aria-labelledby={`${id}-title`}>
   <h2 id={`${id}-title`} class="section-title">
     <CategoryIcon id={id} />
     {category}
