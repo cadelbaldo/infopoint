@@ -6,6 +6,7 @@ import '@fontsource/nunito-sans/700.css';
 import '../styles/global.css';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
+import { link } from '../lib/links';
 
 interface Props {
   title: string;
@@ -34,11 +35,7 @@ const {
       content="#1f1b18"
       media="(prefers-color-scheme: dark)"
     />
-    <link
-      rel="icon"
-      type="image/svg+xml"
-      href={`${import.meta.env.BASE_URL}favicon.svg`}
-    />
+    <link rel="icon" type="image/svg+xml" href={link('favicon.svg')} />
     <title>{title}</title>
   </head>
   <body>

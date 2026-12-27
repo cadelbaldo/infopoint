@@ -1,5 +1,4 @@
 ---
-import type { ImageMetadata } from 'astro';
 import { getCollection } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import SectionNav from '../components/SectionNav.astro';
@@ -8,17 +7,6 @@ import ActivityGroup from '../components/ActivityGroup.astro';
 const activities = (await getCollection('activities')).sort(
   (a, b) => a.data.order - b.data.order,
 );
-
-// Eagerly import the category images so we can resolve them by filename.
-const images = import.meta.glob<{ default: ImageMetadata }>(
-  '../assets/images/activities/*.{jpg,png}',
-  { eager: true },
-);
-const resolveImage = (file: string) => {
-  const match = images[`../assets/images/activities/${file}`];
-  if (!match) throw new Error(`Missing activity image: ${file}`);
-  return match.default;
-};
 ---
 
 <BaseLayout title="Activities — Ca del Baldo Info Point">
@@ -31,7 +19,6 @@ const resolveImage = (file: string) => {
         <ActivityGroup
           id={a.id}
           category={a.data.category}
-          image={resolveImage(a.data.image)}
           items={a.data.items}
         />
       ))
