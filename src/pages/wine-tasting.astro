@@ -27,8 +27,16 @@ const areas = [
         <div class="grid">
           {all
             .filter((w) => w.data.area === area.id)
+            .sort((a, b) => a.data.order - b.data.order)
             .map((w) => (
-              <PlaceCard name={w.data.name} mapUrl={w.data.mapUrl} />
+              <PlaceCard
+                name={w.data.name}
+                mapUrl={w.data.mapUrl}
+                description={w.data.description}
+                travel={w.data.travel}
+                bookingNote={w.data.bookingNote}
+                websiteUrl={w.data.websiteUrl}
+              />
             ))}
         </div>
       </section>

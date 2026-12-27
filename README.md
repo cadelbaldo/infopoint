@@ -16,7 +16,8 @@ All listings live as plain data — no HTML needed:
 | Activities  | `src/data/activities.yaml`  |
 
 Edit the YAML, commit, and the site redeploys automatically. Schemas are defined
-in `src/content.config.ts`.
+in `src/content.config.ts`. Travel times and distances are measured from
+Ca' del Baldo.
 
 ## Local development
 

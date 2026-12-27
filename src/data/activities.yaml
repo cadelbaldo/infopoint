@@ -1,5 +1,6 @@
 # Activities around Lake Garda, grouped into ordered categories.
 # Each category's icon is mapped by `id` in src/components/CategoryIcon.astro.
+# Travel is measured from Ca' del Baldo. Beaches keep coastal order.
 
 - id: beaches
   order: 1
@@ -7,94 +8,197 @@
   items:
     - name: Bardolino — free
       links: [{ label: Map, url: https://goo.gl/maps/d9FVbkaUFb684V8n7 }]
+      travel: { mode: drive, minutes: 16, distanceKm: 11.0 }
     - name: Garda — free
       links: [{ label: Map, url: https://goo.gl/maps/rN3stcZ9cT7WKwT88 }]
+      travel: { mode: drive, minutes: 15, distanceKm: 10.3 }
     - name: Garda — entrance fee
       links: [{ label: Map, url: https://goo.gl/maps/Mtz7WfC7U3MXdj8V9 }]
+      travel: { mode: drive, minutes: 18, distanceKm: 12.4 }
     - name: Torri del Benaco — free
       links: [{ label: Map, url: https://goo.gl/maps/CEU7f75rUBVdQF1b9 }]
+      travel: { mode: drive, minutes: 21, distanceKm: 15.2 }
     - name: Malcesine — free
       links: [{ label: Map, url: https://goo.gl/maps/uy7afRS1FMmvmUmz8 }]
+      travel: { mode: drive, minutes: 44, distanceKm: 31.1 }
     - name: Malcesine — free but small
       links: [{ label: Map, url: https://goo.gl/maps/fdfer1z8QQsqtDWx7 }]
+      travel: { mode: drive, minutes: 46, distanceKm: 33.2 }
     - name: Riva del Garda — free
       links: [{ label: Map, url: https://goo.gl/maps/ZDJZc1qDGduh4y1FA }]
+      travel: { mode: drive, minutes: 59, distanceKm: 66.2 }
     - name: Limone sul Garda — free
       links: [{ label: Map, url: https://goo.gl/maps/iFvU7iiZRKnLFdTg9 }]
+      travel: { mode: drive, minutes: 75, distanceKm: 78.4 }
     - name: Sirmione — free but small
       links: [{ label: Map, url: https://goo.gl/maps/s3BawiD9RHMotMVg8 }]
+      travel: { mode: drive, minutes: 45, distanceKm: 41.2 }
     - name: Cisano — free
       links: [{ label: Map, url: https://goo.gl/maps/EH26asPDWukLkPDx7 }]
+      travel: { mode: drive, minutes: 19, distanceKm: 13.4 }
 
 - id: excursions
   order: 2
   category: Recommended excursions
   items:
     - name: Baldo Cableways
-      links: [{ label: Website, url: https://www.funiviedelbaldo.it }]
+      description: Cable car from Malcesine up Monte Baldo
+      travel: { mode: drive, minutes: 46, distanceKm: 33.1 }
+      links:
+        - { label: Website, url: https://www.funiviedelbaldo.it }
+        - {
+            label: Map,
+            url: 'https://www.google.com/maps/search/?api=1&query=45.7661362,10.813296',
+          }
     - name: Lake Garda ferries
+      description: Timetables for ferries and boats on Lake Garda
       links: [{ label: Website, url: https://www.navigazionelaghi.it }]
     - name: 360 Garda Life
+      description: Outdoor sports and guided experiences on Lake Garda
       links: [{ label: Website, url: https://www.360gardalife.com }]
     - name: Garda Island
-      links: [{ label: Website, url: https://www.isoladelgarda.com/ }]
+      description: Island with villa and gardens, reached by boat
+      links:
+        - { label: Website, url: https://www.isoladelgarda.com/ }
+        - {
+            label: Map,
+            url: 'https://www.google.com/maps/search/?api=1&query=45.5928054,10.5906933',
+          }
     - name: Venice
-      links: [{ label: Website, url: https://www.veneziaunica.it/en }]
+      description: Historic city built on a lagoon in Veneto
+      travel: { mode: drive, minutes: 103, distanceKm: 150.7 }
+      links:
+        - { label: Website, url: https://www.veneziaunica.it/en }
+        - {
+            label: Map,
+            url: 'https://www.google.com/maps/search/?api=1&query=45.4381979,12.3183176',
+          }
     - name: Mantua
-      links: [{ label: Website, url: https://www.turismo.mantova.it/ }]
+      description: Renaissance city of the Gonzaga family
+      travel: { mode: drive, minutes: 51, distanceKm: 65.6 }
+      links:
+        - { label: Website, url: https://www.turismo.mantova.it/ }
+        - {
+            label: Map,
+            url: 'https://www.google.com/maps/search/?api=1&query=45.1563425,10.7914387',
+          }
     - name: Strada del Vino Valpolicella
+      description: Wine route association for Valpolicella wineries and villages
       links: [{ label: Website, url: https://www.stradadelvinovalpolicella.it }]
     - name: San Giorgio di Valpolicella
+      description: Medieval village with a Romanesque parish church
+      travel: { mode: drive, minutes: 28, distanceKm: 20.0 }
       links:
-        [
-          {
+        - {
             label: Website,
             url: https://www.infovalpolicella.it/eng/discover-valpolicella-villages-and-districts/141/san-giorgio-di-valpolicella,
-          },
-        ]
+          }
+        - {
+            label: Map,
+            url: 'https://www.google.com/maps/search/?api=1&query=45.5352628,10.8499251',
+          }
     - name: Parco delle Cascate
-      links: [{ label: Website, url: https://www.parcodellecascate.it }]
+      description: Waterfall park in Molina (Fumane)
+      travel: { mode: drive, minutes: 43, distanceKm: 34.7 }
+      links:
+        - { label: Website, url: https://www.parcodellecascate.it }
+        - {
+            label: Map,
+            url: 'https://www.google.com/maps/search/?api=1&query=45.611964,10.9087935',
+          }
     - name: Malga Ime
-      links: [{ label: Website, url: https://www.malgaime.it/ }]
+      description: Mountain agriturismo on eastern Monte Baldo
+      travel: { mode: drive, minutes: 24, distanceKm: 16.3 }
+      links:
+        - { label: Website, url: https://www.malgaime.it/ }
+        - {
+            label: Map,
+            url: 'https://www.google.com/maps/search/?api=1&query=45.6595525,10.8296048',
+          }
     - name: Malga Pralongo
-      links: [{ label: Website, url: https://www.facebook.com/malgapralongo }]
+      description: Mountain hut serving traditional food on Monte Baldo
+      travel: { mode: drive, minutes: 27, distanceKm: 15.8 }
+      links:
+        - { label: Website, url: https://www.facebook.com/malgapralongo }
+        - {
+            label: Map,
+            url: 'https://www.google.com/maps/search/?api=1&query=45.6571166,10.7895532',
+          }
 
 - id: parks
   order: 3
   category: Theme parks
   items:
     - name: Gardaland
-      links: [{ label: Website, url: https://www.gardaland.it }]
+      description: Amusement park in Castelnuovo del Garda
+      travel: { mode: drive, minutes: 25, distanceKm: 24.4 }
+      links:
+        - { label: Website, url: https://www.gardaland.it }
+        - {
+            label: Map,
+            url: 'https://www.google.com/maps/search/?api=1&query=45.4562903,10.7133011',
+          }
     - name: CanevaWorld
-      links: [{ label: Website, url: https://www.canevaworld.it }]
+      description: Movie-themed park and aquapark in Lazise
+      travel: { mode: drive, minutes: 23, distanceKm: 20.7 }
+      links:
+        - { label: Website, url: https://www.canevaworld.it }
+        - {
+            label: Map,
+            url: 'https://www.google.com/maps/search/?api=1&query=45.476471,10.725684',
+          }
     - name: Parco Sigurtà
-      links: [{ label: Website, url: https://www.sigurta.it }]
+      description: Garden park in Valeggio sul Mincio
+      travel: { mode: drive, minutes: 34, distanceKm: 32.0 }
+      links:
+        - { label: Website, url: https://www.sigurta.it }
+        - {
+            label: Map,
+            url: 'https://www.google.com/maps/search/?api=1&query=45.3577629,10.7347963',
+          }
     - name: Parco Natura Viva
-      links: [{ label: Website, url: https://www.parconaturaviva.it }]
+      description: Wildlife park and safari in Bussolengo
+      travel: { mode: drive, minutes: 23, distanceKm: 18.7 }
+      links:
+        - { label: Website, url: https://www.parconaturaviva.it }
+        - {
+            label: Map,
+            url: 'https://www.google.com/maps/search/?api=1&query=45.4800996,10.7979581',
+          }
 
 - id: lake
   order: 4
   category: Activities on Lake Garda
   items:
     - name: Boat rental in Brenzone
-      links: [{ label: Website, url: https://www.boatrent-tredicuori.it }]
-    - name: Cycling
+      description: Motorboat rental in Castelletto di Brenzone
+      travel: { mode: drive, minutes: 30, distanceKm: 22.3 }
       links:
-        [
-          {
+        - { label: Website, url: https://www.boatrent-tredicuori.it }
+        - {
+            label: Map,
+            url: 'https://www.google.com/maps/search/?api=1&query=45.6870765,10.7496614',
+          }
+    - name: Cycling
+      description: Cycling routes in the province of Verona
+      links:
+        - {
             label: Website,
             url: https://www.piste-ciclabili.com/provincia-verona,
-          },
-        ]
+          }
     - name: Windsurf
+      description: Windsurf schools and rental in Torbole sul Garda
       links:
         - { label: Surf Segnana, url: https://www.surfsegnana.it }
         - { label: Vasco Renna, url: https://www.vascorenna.com/ }
     - name: Equipe Natura
+      description: Outdoor activities and excursions on Garda and Baldo
       links: [{ label: Website, url: https://www.equipenatura.it/ }]
     - name: Xmountain
+      description: Mountain guides for climbing, via ferrata and canyoning
       links: [{ label: Website, url: https://www.xmountain.it }]
     - name: Paragliding
+      description: Tandem paragliding flights over Malcesine
       links: [{ label: Website, url: https://www.tandem-garda.com }]
 
 - id: spa
@@ -102,72 +206,147 @@
   category: Spa
   items:
     - name: Aquardens
-      links: [{ label: Website, url: https://www.aquardens.it }]
-    - name: Gardacqua
-      links: [{ label: Website, url: https://www.gardacqua.org/ }]
-    - name: Thermal spas on Lake Garda
+      description: Thermal park with pools and saunas in Pescantina
+      travel: { mode: drive, minutes: 22, distanceKm: 16.7 }
       links:
-        [
-          {
+        - { label: Website, url: https://www.aquardens.it }
+        - {
+            label: Map,
+            url: 'https://www.google.com/maps/search/?api=1&query=45.5059987,10.826955',
+          }
+    - name: Gardacqua
+      description: Swimming pools and spa in Garda
+      travel: { mode: drive, minutes: 12, distanceKm: 8.3 }
+      links:
+        - { label: Website, url: https://www.gardacqua.org/ }
+        - {
+            label: Map,
+            url: 'https://www.google.com/maps/search/?api=1&query=45.5802014,10.7252143',
+          }
+    - name: Thermal spas on Lake Garda
+      description: Guide to thermal spas and wellness centres on Lake Garda
+      links:
+        - {
             label: Website,
             url: https://www.benesserelagodigarda.com/it/centri-termali-benessere-lago-di-garda,
-          },
-        ]
+          }
     - name: Villa dei Cedri
-      links: [{ label: Website, url: https://www.villadeicedri.it }]
+      description: Thermal park in Colà di Lazise
+      travel: { mode: drive, minutes: 19, distanceKm: 19.0 }
+      links:
+        - { label: Website, url: https://www.villadeicedri.it }
+        - {
+            label: Map,
+            url: 'https://www.google.com/maps/search/?api=1&query=45.4740076,10.7432898',
+          }
 
 - id: museums
   order: 6
   category: Museums
   items:
     - name: Museo del Vino
-      links: [{ label: Website, url: https://www.museodelvino.it }]
-    - name: Museo dell'Olio
-      links: [{ label: Website, url: https://www.museum.it }]
-    - name: Natural History Museum of Mount Baldo and Garda
+      description: Wine museum inside Cantina Zeni in Bardolino
+      travel: { mode: drive, minutes: 18, distanceKm: 13.2 }
       links:
-        [
-          {
+        - { label: Website, url: https://www.museodelvino.it }
+        - {
+            label: Map,
+            url: 'https://www.google.com/maps/search/?api=1&query=45.5389583,10.7347758',
+          }
+    - name: Museo dell'Olio
+      description: Olive oil museum in Cisano di Bardolino
+      travel: { mode: drive, minutes: 20, distanceKm: 14.2 }
+      links:
+        - { label: Website, url: https://www.museum.it }
+        - {
+            label: Map,
+            url: 'https://www.google.com/maps/search/?api=1&query=45.5238598,10.7290804',
+          }
+    - name: Natural History Museum of Mount Baldo and Garda
+      description: Natural history museum in Malcesine
+      travel: { mode: drive, minutes: 46, distanceKm: 33.0 }
+      links:
+        - {
             label: Website,
             url: https://www.visitmalcesine.com/en/the-natural-history-museum-of-mount-baldo-and-garda,
-          },
-        ]
+          }
+        - {
+            label: Map,
+            url: 'https://www.google.com/maps/search/?api=1&query=45.7663257,10.8082677',
+          }
     - name: Museo Fossili di Bolca
-      links: [{ label: Website, url: https://www.museofossilibolca.eu }]
-    - name: Museo di Castelvecchio
+      description: Fossil museum in Bolca (Vestenanova)
+      travel: { mode: drive, minutes: 75, distanceKm: 86.2 }
       links:
-        [
-          {
+        - { label: Website, url: https://www.museofossilibolca.eu }
+        - {
+            label: Map,
+            url: 'https://www.google.com/maps/search/?api=1&query=45.5944628,11.2098315',
+          }
+    - name: Museo di Castelvecchio
+      description: Art museum in a medieval castle in Verona
+      travel: { mode: drive, minutes: 35, distanceKm: 36.0 }
+      links:
+        - {
             label: Website,
             url: https://museodicastelvecchio.comune.verona.it/nqcontent.cfm?a_id=42545,
-          },
-        ]
+          }
+        - {
+            label: Map,
+            url: 'https://www.google.com/maps/search/?api=1&query=45.4396401,10.9882949',
+          }
     - name: Museo Teatro Romano di Verona
+      description: Archaeological museum at the Roman Theatre in Verona
+      travel: { mode: drive, minutes: 40, distanceKm: 38.7 }
       links:
-        [
-          {
+        - {
             label: Website,
             url: https://museoarcheologico.comune.verona.it/nqcontent.cfm?a_id=42704,
-          },
-        ]
+          }
+        - {
+            label: Map,
+            url: 'https://www.google.com/maps/search/?api=1&query=45.4471672,11.0017766',
+          }
 
 - id: territory
   order: 7
   category: Territory
   items:
     - name: Caprino Veronese
+      description: Town at the foot of Monte Baldo
+      travel: { mode: walk, minutes: 8, distanceKm: 0.6 }
       links:
-        [{ label: Website, url: https://www.prolococaprinoveronese.org/en/ }]
+        - { label: Website, url: https://www.prolococaprinoveronese.org/en/ }
+        - {
+            label: Map,
+            url: 'https://www.google.com/maps/search/?api=1&query=45.6063605,10.7950804',
+          }
     - name: VisitGarda
+      description: Official tourism website for Lake Garda
       links: [{ label: Website, url: https://www.visitgarda.com }]
     - name: Veneto
+      description: Outdoor itineraries portal for Veneto
       links: [{ label: Website, url: https://www.magicoveneto.it }]
     - name: Verona
-      links: [{ label: Website, url: https://www.visitverona.it/en }]
+      description: Historic city on the Adige river
+      travel: { mode: drive, minutes: 36, distanceKm: 36.6 }
+      links:
+        - { label: Website, url: https://www.visitverona.it/en }
+        - {
+            label: Map,
+            url: 'https://www.google.com/maps/search/?api=1&query=45.4384761,10.9929582',
+          }
 
 - id: arena
   order: 8
   category: Arena Opera Festival
   items:
     - name: Arena di Verona
-      links: [{ label: Website, url: https://www.arena.it }]
+      description: Roman amphitheatre and opera venue in Verona
+      travel: { mode: drive, minutes: 36, distanceKm: 36.6 }
+      links:
+        - { label: Website, url: https://www.arena.it }
+        - {
+            label: Map,
+            url: 'https://www.google.com/maps/search/?api=1&query=45.4389958,10.9943574',
+          }

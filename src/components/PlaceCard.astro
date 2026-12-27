@@ -1,22 +1,63 @@
 ---
+import { formatTravel, type Travel } from '../lib/travel';
+
 interface Props {
   name: string;
   mapUrl: string;
   description?: string;
   outdoorSeating?: boolean;
+  tags?: string[];
+  travel?: Travel;
+  bookingNote?: string;
+  websiteUrl?: string;
 }
-const { name, mapUrl, description, outdoorSeating } = Astro.props;
+const {
+  name,
+  mapUrl,
+  description,
+  outdoorSeating,
+  tags = [],
+  travel,
+  bookingNote,
+  websiteUrl,
+} = Astro.props;
+
+const MAX_TAGS = 3;
+const cuisineTags = tags.filter((tag) => tag !== 'Outdoor seating');
+const tagBudget = outdoorSeating ? MAX_TAGS - 1 : MAX_TAGS;
+const visibleTags = cuisineTags.slice(0, Math.max(tagBudget, 0));
 ---
 
 <article class="card">
   <div class="card-head">
     <h3>{name}</h3>
-    {outdoorSeating && <span class="tag">🌿 Outdoor seating</span>}
+    {travel && (
+      <p class="travel">
+        <span class="visually-hidden">From Ca' del Baldo: </span>
+        {formatTravel(travel)}
+      </p>
+    )}
   </div>
+  {(outdoorSeating || visibleTags.length > 0) && (
+    <ul class="tags">
+      {outdoorSeating && <li class="tag">🌿 Outdoor seating</li>}
+      {visibleTags.map((tag) => (
+        <li class="tag">{tag}</li>
+      ))}
+    </ul>
+  )}
   {description && <p class="desc">{description}</p>}
-  <a class="btn" href={mapUrl} target="_blank" rel="noopener">
-    📍 Open in Maps
-  </a>
+  {bookingNote && <p class="booking">{bookingNote}</p>}
+  <div class="actions">
+    <a class="btn" href={mapUrl} target="_blank" rel="noopener">
+      📍 Open in Maps
+    </a>
+    {websiteUrl && (
+      <a class="btn btn-ghost" href={websiteUrl} target="_blank" rel="noopener">
+        Website
+      </a>
+    )}
+  </div>
 </article>
 
 <style>
@@ -40,12 +81,24 @@ const { name, mapUrl, description, outdoorSeating } = Astro.props;
 
   .card-head {
     display: flex;
-    flex-wrap: wrap;
-    align-items: baseline;
-    gap: 0.5rem 0.75rem;
+    flex-direction: column;
+    gap: 0.35rem;
   }
   .card h3 {
     font-size: 1.2rem;
+  }
+
+  .travel {
+    font-size: 0.86rem;
+    font-weight: 700;
+    color: var(--ink-soft);
+  }
+
+  .tags {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem;
   }
 
   .tag {
@@ -64,7 +117,16 @@ const { name, mapUrl, description, outdoorSeating } = Astro.props;
     font-size: 0.98rem;
   }
 
-  .btn {
-    align-self: flex-start;
+  .booking {
+    font-size: 0.86rem;
+    font-weight: 700;
+    color: var(--ink-soft);
+  }
+
+  .actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-top: auto;
   }
 </style>

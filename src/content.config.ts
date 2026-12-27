@@ -2,6 +2,12 @@ import { defineCollection } from 'astro:content';
 import { z } from 'astro/zod';
 import { file } from 'astro/loaders';
 
+const travel = z.object({
+  mode: z.enum(['walk', 'drive']),
+  minutes: z.number().int().positive(),
+  distanceKm: z.number().positive(),
+});
+
 // Restaurants and wineries are simple lists grouped by area.
 const restaurants = defineCollection({
   loader: file('src/data/restaurants.yaml'),
@@ -11,6 +17,9 @@ const restaurants = defineCollection({
     mapUrl: z.url(),
     description: z.string(),
     outdoorSeating: z.boolean().default(false),
+    travel,
+    tags: z.array(z.string()).default([]),
+    order: z.number().int().positive(),
   }),
 });
 
@@ -20,6 +29,11 @@ const wineries = defineCollection({
     name: z.string(),
     area: z.enum(['garda', 'valpolicella']),
     mapUrl: z.url(),
+    description: z.string(),
+    travel,
+    bookingNote: z.string().optional(),
+    websiteUrl: z.url().optional(),
+    order: z.number().int().positive(),
   }),
 });
 
@@ -34,6 +48,8 @@ const activities = defineCollection({
       z.object({
         name: z.string(),
         links: z.array(z.object({ label: z.string(), url: z.url() })),
+        description: z.string().optional(),
+        travel: travel.optional(),
       }),
     ),
   }),
