@@ -15,14 +15,12 @@ const activities = (await getCollection('activities')).sort(
     sections={activities.map((a) => ({ id: a.id, label: a.data.category }))}
   />
   <div class="page container">
-    {
-      activities.map((a) => (
-        <ActivityGroup
-          id={a.id}
-          category={a.data.category}
-          items={a.data.items}
-        />
-      ))
-    }
+    {activities.map((a) => (
+      <ActivityGroup
+        id={a.id}
+        category={a.data.category}
+        items={a.data.items}
+      />
+    ))}
   </div>
 </BaseLayout>

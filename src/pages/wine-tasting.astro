@@ -19,33 +19,19 @@ const areas = [
   <h1 class="visually-hidden">Wine Tasting</h1>
   <SectionNav sections={areas.map(({ id, label }) => ({ id, label }))} />
   <div class="page container">
-    {
-      areas.map((area) => (
-        <section id={area.id} aria-labelledby={`${area.id}-title`}>
-          <h2 id={`${area.id}-title`} class="section-title">
-            {area.heading}
-          </h2>
-          <div class="grid">
-            {all
-              .filter((w) => w.data.area === area.id)
-              .map((w) => (
-                <PlaceCard name={w.data.name} mapUrl={w.data.mapUrl} />
-              ))}
-          </div>
-        </section>
-      ))
-    }
+    {areas.map((area) => (
+      <section id={area.id} aria-labelledby={`${area.id}-title`}>
+        <h2 id={`${area.id}-title`} class="section-title">
+          {area.heading}
+        </h2>
+        <div class="grid">
+          {all
+            .filter((w) => w.data.area === area.id)
+            .map((w) => (
+              <PlaceCard name={w.data.name} mapUrl={w.data.mapUrl} />
+            ))}
+        </div>
+      </section>
+    ))}
   </div>
 </BaseLayout>
-
-<style>
-  .grid {
-    display: grid;
-    gap: 1rem;
-  }
-  @media (min-width: 720px) {
-    .grid {
-      grid-template-columns: 1fr 1fr;
-    }
-  }
-</style>

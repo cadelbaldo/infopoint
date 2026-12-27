@@ -4,6 +4,9 @@
   "version": "1.0.0",
   "private": true,
   "license": "AGPL-3.0-or-later",
+  "engines": {
+    "node": ">=24"
+  },
   "scripts": {
     "dev": "astro dev",
     "build": "astro build",
@@ -14,17 +17,17 @@
     "prepare": "husky"
   },
   "dependencies": {
-    "@fontsource/fraunces": "^5.2.9",
-    "@fontsource/nunito-sans": "^5.2.7",
-    "astro": "^6.4.2"
+    "@fontsource/fraunces": "^6.0.1",
+    "@fontsource/nunito-sans": "^6.0.1",
+    "astro": "^7.5.3"
   },
   "devDependencies": {
-    "@astrojs/check": "^0.9.9",
+    "@astrojs/check": "^0.9.12",
     "husky": "^9.1.7",
-    "lint-staged": "^17.0.7",
-    "prettier": "^3.8.3",
-    "prettier-plugin-astro": "^0.14.1",
-    "typescript": "^5.9.3"
+    "lint-staged": "^17.7.1",
+    "prettier": "^3.10.3",
+    "prettier-plugin-astro": "^1.1.2",
+    "typescript": "^6.0.3"
   },
   "lint-staged": {
     "*.{js,ts,mjs,cjs,astro,md,json,yaml,yml,css}": "prettier --write"

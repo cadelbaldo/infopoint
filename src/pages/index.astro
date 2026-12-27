@@ -27,7 +27,11 @@ const cards = [
 <BaseLayout title="Welcome — Ca del Baldo Info Point">
   <section class="hero container">
     <p class="eyebrow">Lake Garda · Monte Baldo</p>
-    <h1>Welcome to your<br /><span>cozy corner</span> of Lake Garda</h1>
+    <h1>
+      Welcome to your
+      <br />
+      <span>cozy corner</span> of Lake Garda
+    </h1>
     <p class="lead">
       A handpicked guide with some suggestions to eat, explore and taste around.
       Tap a card below to get started.
@@ -35,22 +39,20 @@ const cards = [
   </section>
 
   <nav class="cards container" aria-label="Sections">
-    {
-      cards.map((c) => (
-        <a class="home-card" href={c.href}>
-          <span class="emoji" aria-hidden="true">
-            {c.emoji}
-          </span>
-          <span class="card-text">
-            <span class="card-title">{c.title}</span>
-            <span class="card-blurb">{c.blurb}</span>
-          </span>
-          <span class="arrow" aria-hidden="true">
-            →
-          </span>
-        </a>
-      ))
-    }
+    {cards.map((c) => (
+      <a class="home-card" href={c.href}>
+        <span class="emoji" aria-hidden="true">
+          {c.emoji}
+        </span>
+        <span class="card-text">
+          <span class="card-title">{c.title}</span>
+          <span class="card-blurb">{c.blurb}</span>
+        </span>
+        <span class="arrow" aria-hidden="true">
+          →
+        </span>
+      </a>
+    ))}
   </nav>
 </BaseLayout>
 

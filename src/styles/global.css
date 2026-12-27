@@ -166,6 +166,16 @@ img {
   padding-block: clamp(1.5rem, 6vw, 2.5rem) clamp(3rem, 10vw, 5rem);
 }
 
+.grid {
+  display: grid;
+  gap: 1rem;
+}
+@media (min-width: 720px) {
+  .grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
 .section-title {
   font-size: clamp(1.6rem, 6vw, 2.2rem);
   text-align: center;
