@@ -23,14 +23,13 @@ const wineries = defineCollection({
   }),
 });
 
-// Activities are grouped into ordered categories, each with a hero image and a
-// list of items. An item can have more than one link (e.g. Windsurf).
+// Activities are grouped into ordered categories, each with a list of items.
+// An item can have more than one link (e.g. Windsurf).
 const activities = defineCollection({
   loader: file('src/data/activities.yaml'),
   schema: z.object({
     order: z.number(),
     category: z.string(),
-    image: z.string(),
     items: z.array(
       z.object({
         name: z.string(),
