@@ -1,56 +1,113 @@
 # Wineries for tastings, grouped by area (garda | valpolicella).
+# Within each area, entries are sorted by driving time from Ca' del Baldo.
+# Travel is hidden from the site, which is shared by two properties.
 
 - id: vinicio-bronzo
   name: Cantina Vinicio Bronzo
   area: garda
+  order: 1
   mapUrl: https://maps.app.goo.gl/u6CvvURkUjDRVSHKA
-
-- id: monte-zovo
-  name: Azienda Agricola Monte Zovo
-  area: garda
-  mapUrl: https://maps.app.goo.gl/EeotwL7XgRGPSbPp9
+  description: Organic winery in Gaon (Caprino Veronese) producing Bardolino and Bardolino Chiaretto
+  travel: { mode: drive, minutes: 4, distanceKm: 1.3 }
+  bookingNote: Booking required (48h+, Apr–Aug)
+  websiteUrl: https://www.cantinaviniciobronzo.com/en/
 
 - id: gentili
   name: Cantina Gentili
   area: garda
+  order: 2
   mapUrl: https://maps.app.goo.gl/YaZK9ZhH9N8ARsSb6
+  description: Winery in Pesina (Caprino Veronese) producing Bardolino, Chiaretto and Metodo Classico sparkling wines
+  travel: { mode: drive, minutes: 6, distanceKm: 3.2 }
+  bookingNote: Booking recommended
+  websiteUrl: https://visite.cantinagentili.com/en/
 
 - id: la-presa
   name: Tenuta La Presa
   area: garda
+  order: 3
   mapUrl: https://maps.app.goo.gl/U1A6e1pJFj8t5dRh9
+  description: Wine relais in Località La Presa (Caprino Veronese) producing Bardolino, Chiaretto, Lugana and Custoza
+  travel: { mode: drive, minutes: 7, distanceKm: 3.3 }
+  bookingNote: Booking recommended
+  websiteUrl: https://www.tenutalapresa.it/en/
+
+- id: monte-zovo
+  name: Azienda Agricola Monte Zovo
+  area: garda
+  order: 4
+  mapUrl: https://maps.app.goo.gl/EeotwL7XgRGPSbPp9
+  description: Family winery in Località Zovo (Caprino Veronese) producing Bardolino, Chiaretto, Lugana, Valpolicella and Amarone
+  travel: { mode: drive, minutes: 7, distanceKm: 3.3 }
+  bookingNote: By appointment
+  websiteUrl: https://www.montezovo.com/en/
 
 - id: villa-calicantus
   name: Villa Calicantus
   area: garda
+  order: 5
   mapUrl: https://maps.app.goo.gl/7Uz5PF4tVhjY6tWc9
-
-- id: zeni
-  name: Cantina F.lli Zeni
-  area: garda
-  mapUrl: https://maps.app.goo.gl/1962eRRkYmhdAF1JA
-
-- id: guerrieri-rizzardi
-  name: Cantina Guerrieri Rizzardi
-  area: garda
-  mapUrl: https://maps.app.goo.gl/QSLBu3J5fRKZw8zE7
+  description: Biodynamic winery in Calmasino (Bardolino) producing Bardolino wines
+  travel: { mode: drive, minutes: 17, distanceKm: 12.2 }
+  bookingNote: Booking recommended
+  websiteUrl: https://www.villacalicantus.it/en/
 
 - id: lenotti
   name: Cantina Lenotti
   area: garda
+  order: 6
   mapUrl: https://maps.app.goo.gl/GoHsMKadNWXHWVM38
+  description: Family winery in Bardolino producing Bardolino, Chiaretto, Amarone, Soave, Custoza and Lugana
+  travel: { mode: drive, minutes: 17, distanceKm: 12.3 }
+  bookingNote: Booking recommended
+  websiteUrl: https://www.lenotti.com/en/
+
+- id: guerrieri-rizzardi
+  name: Cantina Guerrieri Rizzardi
+  area: garda
+  order: 7
+  mapUrl: https://maps.app.goo.gl/QSLBu3J5fRKZw8zE7
+  description: Historic winery in Bardolino producing Bardolino, Valpolicella, Amarone and Soave
+  travel: { mode: drive, minutes: 18, distanceKm: 12.6 }
+  bookingNote: Booking recommended
+  websiteUrl: https://www.guerrieri-rizzardi.it/en/
+
+- id: zeni
+  name: Cantina F.lli Zeni
+  area: garda
+  order: 8
+  mapUrl: https://maps.app.goo.gl/1962eRRkYmhdAF1JA
+  description: Winery and Wine Museum in Bardolino producing Bardolino, Valpolicella, Ripasso and Amarone
+  travel: { mode: drive, minutes: 18, distanceKm: 13.2 }
+  bookingNote: No booking needed (≤10 guests)
+  websiteUrl: https://www.zeni.it/en/visits.html
 
 - id: enoteca-masi
   name: Enoteca Masi
   area: valpolicella
+  order: 1
   mapUrl: https://maps.app.goo.gl/JNsdisqsSkSgWGG18
-
-- id: amarone-brunelli
-  name: Amarone Brunelli
-  area: valpolicella
-  mapUrl: https://maps.app.goo.gl/8mQWDtn8B5aRjY2E7
+  description: Masi's historic winery in Gargagnago (Valpolicella Classica) producing Valpolicella, Ripasso and Amarone
+  travel: { mode: drive, minutes: 24, distanceKm: 18.3 }
+  bookingNote: Booking recommended
+  websiteUrl: https://www.masi.it/en/masi-wine-experience/visit-our-sites/masi-winery-valpolicella-wine-tour/
 
 - id: nicolis
   name: Nicolis Winery
   area: valpolicella
+  order: 2
   mapUrl: https://maps.app.goo.gl/MqjJtiGFvQHS1wv56
+  description: Family winery in San Pietro in Cariano (Valpolicella Classica) producing Valpolicella, Ripasso, Amarone and Lugana
+  travel: { mode: drive, minutes: 28, distanceKm: 21.2 }
+  bookingNote: Booking required
+  websiteUrl: https://www.vininicolis.com/?lang=en
+
+- id: amarone-brunelli
+  name: Amarone Brunelli
+  area: valpolicella
+  order: 3
+  mapUrl: https://maps.app.goo.gl/8mQWDtn8B5aRjY2E7
+  description: Winery in San Pietro in Cariano (Valpolicella Classica) producing Valpolicella, Ripasso, Amarone and Recioto
+  travel: { mode: drive, minutes: 28, distanceKm: 21.0 }
+  bookingNote: No booking needed (≤5 guests)
+  websiteUrl: https://www.brunelliwine.com/en/

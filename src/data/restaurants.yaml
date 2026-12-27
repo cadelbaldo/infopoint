@@ -1,163 +1,235 @@
 # Restaurants near Ca del Baldo, grouped by area (caprino | spiazzi).
 # Each entry needs a unique `id` for the Astro content loader.
-
-- id: gaon
-  name: Restaurant / Pizzeria Gaon
-  area: caprino
-  mapUrl: https://maps.app.goo.gl/C36LyHM8jdPfKnnp6
-  description: 'Informal and easy trattoria 1 km from Ca del Baldo. Specialties: pasta, grilled meat, pizza.'
-  outdoorSeating: true
-
-- id: nuova-marconi
-  name: Restaurant / Pizzeria Nuova Marconi
-  area: caprino
-  mapUrl: https://maps.app.goo.gl/msMBE5YbTYHvvFy38
-  description: 'Informal and easy pizzeria 1 km from Ca del Baldo. Specialty: pizza.'
-  outdoorSeating: true
-
-- id: athena
-  name: Restaurant / Pizzeria Athena
-  area: caprino
-  mapUrl: https://maps.app.goo.gl/uCgAoNExyj5WyguL9
-  description: 'Nice and informal, 800 m from Ca del Baldo. Specialties: pasta, salads, meat, pizza.'
-  outdoorSeating: true
-
-- id: alle-querce
-  name: Restaurant / Pizzeria Alle Querce
-  area: caprino
-  mapUrl: https://maps.app.goo.gl/c2AzmcqfbPZcq9Z77
-  description: 'Informal pizzeria 2 km from Ca del Baldo. Specialties: pasta, fish, pizza, salads.'
-  outdoorSeating: true
-
-- id: al-frantoio
-  name: Restaurant Al Frantoio
-  area: caprino
-  mapUrl: https://maps.app.goo.gl/zZL3vJdD7uNcjyx58
-  description: 'Typical and elegant restaurant 3.5 km from Ca del Baldo. Specialties: pasta, rice, fish, meat, Venetian cuisine, wines.'
-  outdoorSeating: true
-
-- id: villa-cariola
-  name: Restaurant Villa Cariola
-  area: caprino
-  mapUrl: https://maps.app.goo.gl/SHrvonXjtkdPiFae9
-  description: 'Elegant and charming restaurant in a 17th-century villa, 2 km from Ca del Baldo. Specialty: fine cuisine.'
-  outdoorSeating: false
+# Within each area: walkable places first (by walking time), then driving
+# places by driving time. Travel is measured from Ca' del Baldo and hidden
+# from the site, which is shared by two properties.
 
 - id: san-marco
   name: Restaurant San Marco
   area: caprino
+  order: 1
   mapUrl: https://maps.app.goo.gl/G5YtBUcQ5PUfXAq99
   description: 'Elegant restaurant in the center of Caprino. Specialties: pasta, fish, soup. Outdoor dining available — booking recommended.'
   outdoorSeating: true
+  travel: { mode: walk, minutes: 10, distanceKm: 0.7 }
+  tags: [Fish]
+
+- id: athena
+  name: Restaurant / Pizzeria Athena
+  area: caprino
+  order: 2
+  mapUrl: https://maps.app.goo.gl/uCgAoNExyj5WyguL9
+  description: 'Nice and informal. Specialties: pasta, salads, meat, pizza.'
+  outdoorSeating: true
+  travel: { mode: walk, minutes: 10, distanceKm: 0.75 }
+  tags: [Pizza]
 
 - id: al-centrale
   name: Restaurant Al Centrale
   area: caprino
+  order: 3
   mapUrl: https://maps.app.goo.gl/A8CH87NE5qf993F38
   description: 'Typical, long-established restaurant in the center of Caprino. Specialties: pasta, grilled meat, Venetian cuisine, wines.'
   outdoorSeating: true
+  travel: { mode: walk, minutes: 11, distanceKm: 0.8 }
+  tags: [Venetian cuisine]
 
-- id: miramonte
-  name: Pizzeria / Hamburger MiraMonte
+- id: nuova-marconi
+  name: Marconi
   area: caprino
-  mapUrl: https://maps.app.goo.gl/jYq68FwzJE2s5THaA
-  description: 'Informal and easy pizzeria 4 km from Ca del Baldo. Specialties: pizza, hamburgers, salads, vegan food.'
+  order: 4
+  mapUrl: https://maps.app.goo.gl/msMBE5YbTYHvvFy38
+  description: 'Informal and easy pizzeria. Specialty: pizza.'
   outdoorSeating: true
+  travel: { mode: drive, minutes: 3, distanceKm: 1.5 }
+  tags: [Pizzeria]
 
-- id: cima-11
-  name: Restaurant Cima 11
+- id: gaon
+  name: Restaurant / Pizzeria Gaon
   area: caprino
-  mapUrl: https://maps.app.goo.gl/Nc7e48Hdxo7UTd8t6
-  description: 'Informal and easy trattoria 5 km from Ca del Baldo. Specialties: pasta, grilled meat.'
+  order: 5
+  mapUrl: https://maps.app.goo.gl/C36LyHM8jdPfKnnp6
+  description: 'Informal and easy trattoria. Specialties: pasta, grilled meat, pizza.'
+  outdoorSeating: true
+  travel: { mode: drive, minutes: 4, distanceKm: 1.2 }
+  tags: [Trattoria, Pizza]
+
+- id: villa-cariola
+  name: Restaurant Villa Cariola
+  area: caprino
+  order: 6
+  mapUrl: https://maps.app.goo.gl/SHrvonXjtkdPiFae9
+  description: 'Elegant and charming restaurant in a 17th-century villa. Specialty: fine cuisine.'
   outdoorSeating: false
+  travel: { mode: drive, minutes: 5, distanceKm: 2.6 }
+  tags: [Fine dining]
+
+- id: alle-querce
+  name: Restaurant / Pizzeria Alle Querce
+  area: caprino
+  order: 7
+  mapUrl: https://maps.app.goo.gl/c2AzmcqfbPZcq9Z77
+  description: 'Informal pizzeria. Specialties: pasta, fish, pizza, salads.'
+  outdoorSeating: true
+  travel: { mode: drive, minutes: 5, distanceKm: 2.9 }
+  tags: [Pizzeria, Fish]
 
 - id: al-vecchio-forno
   name: Restaurant Al Vecchio Forno
   area: caprino
+  order: 8
   mapUrl: https://maps.app.goo.gl/dR5d6e5Ziyg5NLTv6
-  description: 'Elegant restaurant and trattoria 3 km from Ca del Baldo. Specialties: pasta, meat, pizza, Venetian cuisine.'
+  description: 'Elegant restaurant and trattoria. Specialties: pasta, meat, pizza, Venetian cuisine.'
   outdoorSeating: false
+  travel: { mode: drive, minutes: 6, distanceKm: 3.1 }
+  tags: [Trattoria, Pizza, Venetian cuisine]
 
-- id: allitalia
-  name: Restaurant Trattoria all'Italia
-  area: spiazzi
-  mapUrl: https://maps.app.goo.gl/tqNCLPtSfzXP6U6u7
-  description: 'Informal restaurant in Spiazzi serving local specialties.'
+- id: miramonte
+  name: Pizzeria / Hamburger MiraMonte
+  area: caprino
+  order: 9
+  mapUrl: https://maps.app.goo.gl/jYq68FwzJE2s5THaA
+  description: 'Informal and easy pizzeria. Specialties: pizza, hamburgers, salads, vegan food.'
   outdoorSeating: true
+  travel: { mode: drive, minutes: 6, distanceKm: 3.6 }
+  tags: [Pizzeria, Burgers]
 
-- id: parc-hotel-san-pietro
-  name: Restaurant Parc Hotel San Pietro
-  area: spiazzi
-  mapUrl: https://maps.app.goo.gl/x9xXrhuMw3gje75F6
-  description: 'Cozy restaurant with refined cuisine in a distinctively furnished setting.'
-  outdoorSeating: false
-
-- id: la-lanterna
-  name: Pizzeria / Restaurant La Lanterna
-  area: spiazzi
-  mapUrl: https://maps.app.goo.gl/Nv6K9wXsLtnv89Yj8
-  description: 'Informal pizzeria and restaurant in a distinctively furnished setting, in the center of Spiazzi.'
-  outdoorSeating: false
-
-- id: le-tavernette-del-baldo
-  name: Restaurant Le Tavernette del Baldo
-  area: spiazzi
-  mapUrl: https://maps.app.goo.gl/AuNEro76xmw6DC4q6
-  description: 'Cozy and easy restaurant in Spiazzi with a typical menu.'
-  outdoorSeating: false
-
-- id: locanda-tre-vie
-  name: Locanda Tre Vie
-  area: spiazzi
-  mapUrl: https://maps.app.goo.gl/386mUEVVQnAJJFPd7
-  description: 'Typical restaurant in Spiazzi with a breathtaking view.'
+- id: al-frantoio
+  name: Restaurant Al Frantoio
+  area: caprino
+  order: 10
+  mapUrl: https://maps.app.goo.gl/zZL3vJdD7uNcjyx58
+  description: 'Typical and elegant restaurant. Specialties: pasta, rice, fish, meat, Venetian cuisine, wines.'
   outdoorSeating: true
+  travel: { mode: drive, minutes: 6, distanceKm: 3.4 }
+  tags: [Venetian cuisine, Fish]
 
-- id: flower
-  name: Trattoria Pizzeria Flower
-  area: spiazzi
-  mapUrl: https://maps.app.goo.gl/TwtmHXPaxwUutKeVA
-  description: 'Easy-going restaurant in Spiazzi with a typical menu.'
-  outdoorSeating: true
+- id: cima-11
+  name: Restaurant Cima 11
+  area: caprino
+  order: 11
+  mapUrl: https://maps.app.goo.gl/Nc7e48Hdxo7UTd8t6
+  description: 'Informal and easy trattoria. Specialties: pasta, grilled meat.'
+  outdoorSeating: false
+  travel: { mode: drive, minutes: 8, distanceKm: 4.3 }
+  tags: [Trattoria]
 
 - id: la-baita
   name: Restaurant La Baita
   area: spiazzi
+  order: 1
   mapUrl: https://maps.app.goo.gl/SVCy827wXh3kH8Hr9
-  description: 'Informal, easy open-air restaurant 10 km from Ca del Baldo. Specialties: pasta, grilled meat, pizza.'
+  description: 'Informal, easy open-air restaurant. Specialties: pasta, grilled meat, pizza.'
   outdoorSeating: true
+  travel: { mode: drive, minutes: 11, distanceKm: 8.2 }
+  tags: [Pizza]
+
+- id: flower
+  name: Trattoria Pizzeria Flower
+  area: spiazzi
+  order: 2
+  mapUrl: https://maps.app.goo.gl/TwtmHXPaxwUutKeVA
+  description: 'Easy-going restaurant in Spiazzi with a typical menu.'
+  outdoorSeating: true
+  travel: { mode: drive, minutes: 14, distanceKm: 10.9 }
+  tags: [Trattoria, Pizzeria]
+
+- id: parc-hotel-san-pietro
+  name: Restaurant Parc Hotel San Pietro
+  area: spiazzi
+  order: 3
+  mapUrl: https://maps.app.goo.gl/x9xXrhuMw3gje75F6
+  description: 'Cozy restaurant with refined cuisine in a distinctively furnished setting.'
+  outdoorSeating: false
+  travel: { mode: drive, minutes: 14, distanceKm: 10.9 }
+  tags: []
 
 - id: speranza
   name: Trattoria Speranza
   area: spiazzi
+  order: 4
   mapUrl: https://maps.app.goo.gl/mdQa97ztGV5bvSeo6
   description: 'Central restaurant in Spiazzi. Specialty: local dishes.'
   outdoorSeating: true
+  travel: { mode: drive, minutes: 14, distanceKm: 10.9 }
+  tags: [Local cuisine]
+
+- id: allitalia
+  name: Restaurant Trattoria all'Italia
+  area: spiazzi
+  order: 5
+  mapUrl: https://maps.app.goo.gl/tqNCLPtSfzXP6U6u7
+  description: 'Informal restaurant in Spiazzi serving local specialties.'
+  outdoorSeating: true
+  travel: { mode: drive, minutes: 14, distanceKm: 10.9 }
+  tags: [Local cuisine]
+
+- id: la-lanterna
+  name: Pizzeria / Restaurant La Lanterna
+  area: spiazzi
+  order: 6
+  mapUrl: https://maps.app.goo.gl/Nv6K9wXsLtnv89Yj8
+  description: 'Informal pizzeria and restaurant in a distinctively furnished setting, in the center of Spiazzi.'
+  outdoorSeating: false
+  travel: { mode: drive, minutes: 14, distanceKm: 11.0 }
+  tags: [Pizzeria]
+
+- id: locanda-tre-vie
+  name: Locanda Tre Vie
+  area: spiazzi
+  order: 7
+  mapUrl: https://maps.app.goo.gl/386mUEVVQnAJJFPd7
+  description: 'Typical restaurant in Spiazzi with a breathtaking view.'
+  outdoorSeating: true
+  travel: { mode: drive, minutes: 14, distanceKm: 10.9 }
+  tags: [Local cuisine]
+
+- id: le-tavernette-del-baldo
+  name: Restaurant Le Tavernette del Baldo
+  area: spiazzi
+  order: 8
+  mapUrl: https://maps.app.goo.gl/AuNEro76xmw6DC4q6
+  description: 'Cozy and easy restaurant in Spiazzi with a typical menu.'
+  outdoorSeating: false
+  travel: { mode: drive, minutes: 14, distanceKm: 11.0 }
+  tags: [Local cuisine]
 
 - id: al-cacciatore
   name: Restaurant Al Cacciatore
   area: spiazzi
+  order: 9
   mapUrl: https://maps.app.goo.gl/2UtHdfFCHPXYzQ289
-  description: 'Nice restaurant 6 km from Spiazzi serving typical mountain food.'
+  description: 'Nice restaurant serving typical mountain food.'
   outdoorSeating: true
+  travel: { mode: drive, minutes: 24, distanceKm: 17.4 }
+  tags: [Mountain cuisine]
 
 - id: malga-ime
   name: Agriturismo Malga Ime
   area: spiazzi
+  order: 10
   mapUrl: https://maps.app.goo.gl/ZoxvHwUqTcCARoWE7
-  description: 'Informal and easy agriturismo surrounded by mountains, 6 km from Spiazzi. Typical mountain food.'
+  description: 'Informal and easy agriturismo surrounded by mountains. Typical mountain food.'
   outdoorSeating: true
+  travel: { mode: drive, minutes: 24, distanceKm: 16.3 }
+  tags: [Agriturismo, Mountain cuisine]
 
 - id: bar-le-cime
   name: Bar Le Cime
   area: spiazzi
+  order: 11
   mapUrl: https://maps.app.goo.gl/wDcNnVMDv7UsGyAM8
   description: 'Cute, well-kept bar for a quick snack or aperitif.'
   outdoorSeating: false
+  travel: { mode: drive, minutes: 27, distanceKm: 20.5 }
+  tags: [Bar & aperitif]
 
 - id: chalet-novezza
   name: Chalet Novezza
   area: spiazzi
+  order: 12
   mapUrl: https://maps.app.goo.gl/fqiWhiHHUySue3Dp7
-  description: 'Chalet in the middle of the mountains, 10 km from Spiazzi. Ideal for a break or lunch after trekking.'
+  description: 'Chalet in the middle of the mountains. Ideal for a break or lunch after trekking.'
   outdoorSeating: true
+  travel: { mode: drive, minutes: 27, distanceKm: 20.6 }
+  tags: [Mountain hut]

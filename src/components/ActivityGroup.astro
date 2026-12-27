@@ -4,7 +4,11 @@ import CategoryIcon from './CategoryIcon.astro';
 interface Props {
   id: string;
   category: string;
-  items: { name: string; links: { label: string; url: string }[] }[];
+  items: {
+    name: string;
+    links: { label: string; url: string }[];
+    description?: string;
+  }[];
 }
 const { id, category, items } = Astro.props;
 ---
@@ -18,7 +22,12 @@ const { id, category, items } = Astro.props;
     <ul class="items">
       {items.map((item) => (
         <li>
-          <span class="item-name">{item.name}</span>
+          <div class="item-main">
+            <span class="item-name">{item.name}</span>
+            {item.description && (
+              <span class="item-desc">{item.description}</span>
+            )}
+          </div>
           <span class="item-links">
             {item.links.map((l) => (
               <a
@@ -58,9 +67,9 @@ const { id, category, items } = Astro.props;
   .items li {
     display: flex;
     flex-wrap: wrap;
-    align-items: center;
+    align-items: flex-start;
     justify-content: space-between;
-    gap: 0.5rem 0.75rem;
+    gap: 0.55rem 0.75rem;
     padding: 0.85rem 0;
     border-bottom: 1px solid var(--border);
   }
@@ -68,9 +77,23 @@ const { id, category, items } = Astro.props;
     border-bottom: none;
   }
 
+  .item-main {
+    display: flex;
+    flex-direction: column;
+    gap: 0.15rem;
+    min-width: min(100%, 12rem);
+    flex: 1 1 12rem;
+  }
+
   .item-name {
     font-weight: 700;
     color: var(--ink);
+  }
+
+  .item-desc {
+    font-size: 0.86rem;
+    color: var(--ink-soft);
+    line-height: 1.4;
   }
 
   .item-links {

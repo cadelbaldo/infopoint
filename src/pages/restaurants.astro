@@ -23,12 +23,14 @@ const areas = [
         <div class="grid">
           {all
             .filter((r) => r.data.area === area.id)
+            .sort((a, b) => a.data.order - b.data.order)
             .map((r) => (
               <PlaceCard
                 name={r.data.name}
                 mapUrl={r.data.mapUrl}
                 description={r.data.description}
                 outdoorSeating={r.data.outdoorSeating}
+                tags={r.data.tags}
               />
             ))}
         </div>
