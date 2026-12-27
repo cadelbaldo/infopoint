@@ -5,7 +5,7 @@
   name: Restaurant / Pizzeria Gaon
   area: caprino
   mapUrl: https://maps.app.goo.gl/C36LyHM8jdPfKnnp6
-  description: 'Informal and easy trattoria 1 km from Ca del Baldo. Specialties: noodles, grilled meat, pizza.'
+  description: 'Informal and easy trattoria 1 km from Ca del Baldo. Specialties: pasta, grilled meat, pizza.'
   outdoorSeating: true
 
 - id: nuova-marconi
@@ -19,21 +19,21 @@
   name: Restaurant / Pizzeria Athena
   area: caprino
   mapUrl: https://maps.app.goo.gl/uCgAoNExyj5WyguL9
-  description: 'Nice and informal, 800 m from Ca del Baldo. Specialties: noodles, salads, meat, pizza.'
+  description: 'Nice and informal, 800 m from Ca del Baldo. Specialties: pasta, salads, meat, pizza.'
   outdoorSeating: true
 
 - id: alle-querce
   name: Restaurant / Pizzeria Alle Querce
   area: caprino
   mapUrl: https://maps.app.goo.gl/c2AzmcqfbPZcq9Z77
-  description: 'Informal pizzeria 2 km from Ca del Baldo. Specialties: noodles, fish, pizza, salads.'
+  description: 'Informal pizzeria 2 km from Ca del Baldo. Specialties: pasta, fish, pizza, salads.'
   outdoorSeating: true
 
 - id: al-frantoio
   name: Restaurant Al Frantoio
   area: caprino
   mapUrl: https://maps.app.goo.gl/zZL3vJdD7uNcjyx58
-  description: 'Typical and elegant restaurant 3.5 km from Ca del Baldo. Specialties: noodles, rice, fish, meat, Venetian cuisine, wines.'
+  description: 'Typical and elegant restaurant 3.5 km from Ca del Baldo. Specialties: pasta, rice, fish, meat, Venetian cuisine, wines.'
   outdoorSeating: true
 
 - id: villa-cariola
@@ -47,14 +47,14 @@
   name: Restaurant San Marco
   area: caprino
   mapUrl: https://maps.app.goo.gl/G5YtBUcQ5PUfXAq99
-  description: 'Elegant restaurant in the center of Caprino. Specialties: noodles, fish, soup. Outdoor dining available — booking recommended.'
+  description: 'Elegant restaurant in the center of Caprino. Specialties: pasta, fish, soup. Outdoor dining available — booking recommended.'
   outdoorSeating: true
 
 - id: al-centrale
   name: Restaurant Al Centrale
   area: caprino
   mapUrl: https://maps.app.goo.gl/A8CH87NE5qf993F38
-  description: 'Typical, long-established restaurant in the center of Caprino. Specialties: noodles, grilled meat, Venetian cuisine, wines.'
+  description: 'Typical, long-established restaurant in the center of Caprino. Specialties: pasta, grilled meat, Venetian cuisine, wines.'
   outdoorSeating: true
 
 - id: miramonte
@@ -68,14 +68,14 @@
   name: Restaurant Cima 11
   area: caprino
   mapUrl: https://maps.app.goo.gl/Nc7e48Hdxo7UTd8t6
-  description: 'Informal and easy trattoria 5 km from Ca del Baldo. Specialties: noodles, grilled meat.'
+  description: 'Informal and easy trattoria 5 km from Ca del Baldo. Specialties: pasta, grilled meat.'
   outdoorSeating: false
 
 - id: al-vecchio-forno
   name: Restaurant Al Vecchio Forno
   area: caprino
   mapUrl: https://maps.app.goo.gl/dR5d6e5Ziyg5NLTv6
-  description: 'Elegant restaurant and trattoria 3 km from Ca del Baldo. Specialties: noodles, meat, pizza, Venetian cuisine.'
+  description: 'Elegant restaurant and trattoria 3 km from Ca del Baldo. Specialties: pasta, meat, pizza, Venetian cuisine.'
   outdoorSeating: false
 
 - id: allitalia
@@ -89,7 +89,7 @@
   name: Restaurant Parc Hotel San Pietro
   area: spiazzi
   mapUrl: https://maps.app.goo.gl/x9xXrhuMw3gje75F6
-  description: 'Cosy restaurant with refined cuisine in a distinctively furnished setting.'
+  description: 'Cozy restaurant with refined cuisine in a distinctively furnished setting.'
   outdoorSeating: false
 
 - id: la-lanterna
@@ -103,7 +103,7 @@
   name: Restaurant Le Tavernette del Baldo
   area: spiazzi
   mapUrl: https://maps.app.goo.gl/AuNEro76xmw6DC4q6
-  description: 'Cosy and easy restaurant in Spiazzi with a typical menu.'
+  description: 'Cozy and easy restaurant in Spiazzi with a typical menu.'
   outdoorSeating: false
 
 - id: locanda-tre-vie
@@ -124,7 +124,7 @@
   name: Restaurant La Baita
   area: spiazzi
   mapUrl: https://maps.app.goo.gl/SVCy827wXh3kH8Hr9
-  description: 'Informal, easy open-air restaurant 10 km from Ca del Baldo. Specialties: noodles, grilled meat, pizza.'
+  description: 'Informal, easy open-air restaurant 10 km from Ca del Baldo. Specialties: pasta, grilled meat, pizza.'
   outdoorSeating: true
 
 - id: speranza
