@@ -27,7 +27,7 @@ npm run build    # output to dist/
 npm run preview  # preview the production build
 ```
 
-Requires Node 22.12+.
+Requires Node 24+.
 
 ## Deployment
 

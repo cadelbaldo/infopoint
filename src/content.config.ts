@@ -1,5 +1,5 @@
 import { defineCollection } from 'astro:content';
-import { z } from 'astro:schema';
+import { z } from 'astro/zod';
 import { file } from 'astro/loaders';
 
 // Restaurants and wineries are simple lists grouped by area.
@@ -8,7 +8,7 @@ const restaurants = defineCollection({
   schema: z.object({
     name: z.string(),
     area: z.enum(['caprino', 'spiazzi']),
-    mapUrl: z.string().url(),
+    mapUrl: z.url(),
     description: z.string(),
     outdoorSeating: z.boolean().default(false),
   }),
@@ -19,7 +19,7 @@ const wineries = defineCollection({
   schema: z.object({
     name: z.string(),
     area: z.enum(['garda', 'valpolicella']),
-    mapUrl: z.string().url(),
+    mapUrl: z.url(),
   }),
 });
 
@@ -33,7 +33,7 @@ const activities = defineCollection({
     items: z.array(
       z.object({
         name: z.string(),
-        links: z.array(z.object({ label: z.string(), url: z.string().url() })),
+        links: z.array(z.object({ label: z.string(), url: z.url() })),
       }),
     ),
   }),

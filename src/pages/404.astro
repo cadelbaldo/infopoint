@@ -20,18 +20,18 @@ const quickLinks = [
       This path seems to have wandered off the trail. Let's get you back to the
       guide.
     </p>
-    <a class="btn" href={link('')}>Back to Home</a>
+    <a class="btn" href={link('')}>
+      Back to Home
+    </a>
     <nav aria-label="Quick links">
       <ul>
-        {
-          quickLinks.map((l) => (
-            <li>
-              <a class="btn-ghost btn" href={l.href}>
-                {l.label}
-              </a>
-            </li>
-          ))
-        }
+        {quickLinks.map((l) => (
+          <li>
+            <a class="btn-ghost btn" href={l.href}>
+              {l.label}
+            </a>
+          </li>
+        ))}
       </ul>
     </nav>
   </section>

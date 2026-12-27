@@ -14,8 +14,9 @@ const { name, mapUrl, description, outdoorSeating } = Astro.props;
     {outdoorSeating && <span class="tag">🌿 Outdoor seating</span>}
   </div>
   {description && <p class="desc">{description}</p>}
-  <a class="btn" href={mapUrl} target="_blank" rel="noopener">📍 Open in Maps</a
-  >
+  <a class="btn" href={mapUrl} target="_blank" rel="noopener">
+    📍 Open in Maps
+  </a>
 </article>
 
 <style>

@@ -7,13 +7,11 @@ const { sections } = Astro.props;
 
 <nav class="section-nav" aria-label="Jump to section">
   <ul>
-    {
-      sections.map((s) => (
-        <li>
-          <a href={`#${s.id}`}>{s.label}</a>
-        </li>
-      ))
-    }
+    {sections.map((s) => (
+      <li>
+        <a href={`#${s.id}`}>{s.label}</a>
+      </li>
+    ))}
   </ul>
 </nav>
 

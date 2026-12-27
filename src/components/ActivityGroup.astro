@@ -11,29 +11,28 @@ const { id, category, items } = Astro.props;
 
 <section class="activity" id={id} aria-labelledby={`${id}-title`}>
   <h2 id={`${id}-title`} class="section-title">
-    <CategoryIcon id={id} />{category}
+    <CategoryIcon id={id} />
+    {category}
   </h2>
   <div class="activity-card">
     <ul class="items">
-      {
-        items.map((item) => (
-          <li>
-            <span class="item-name">{item.name}</span>
-            <span class="item-links">
-              {item.links.map((l) => (
-                <a
-                  class="btn-ghost btn"
-                  href={l.url}
-                  target="_blank"
-                  rel="noopener"
-                >
-                  {l.label}
-                </a>
-              ))}
-            </span>
-          </li>
-        ))
-      }
+      {items.map((item) => (
+        <li>
+          <span class="item-name">{item.name}</span>
+          <span class="item-links">
+            {item.links.map((l) => (
+              <a
+                class="btn-ghost btn"
+                href={l.url}
+                target="_blank"
+                rel="noopener"
+              >
+                {l.label}
+              </a>
+            ))}
+          </span>
+        </li>
+      ))}
     </ul>
   </div>
 </section>
