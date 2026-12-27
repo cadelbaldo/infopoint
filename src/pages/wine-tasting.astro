@@ -21,8 +21,8 @@ const areas = [
   <div class="page container">
     {
       areas.map((area) => (
-        <section aria-labelledby={`${area.id}-title`}>
-          <h2 id={area.id} class="section-title">
+        <section id={area.id} aria-labelledby={`${area.id}-title`}>
+          <h2 id={`${area.id}-title`} class="section-title">
             {area.heading}
           </h2>
           <div class="grid">
