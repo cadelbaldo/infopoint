@@ -1,0 +1,74 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { link } from '../lib/links';
+
+const quickLinks = [
+  { label: 'Restaurants', href: link('restaurants.html') },
+  { label: 'Activities', href: link('activities.html') },
+  { label: 'Wine Tasting', href: link('wine-tasting.html') },
+];
+---
+
+<BaseLayout
+  title="Page not found — Ca del Baldo Info Point"
+  description="This page does not exist. Head back to the Ca del Baldo guide."
+>
+  <section class="not-found container">
+    <p class="eyebrow">Error 404</p>
+    <h1>Page not found</h1>
+    <p class="lead">
+      This path seems to have wandered off the trail. Let's get you back to the
+      guide.
+    </p>
+    <a class="btn" href={link('')}>Back to Home</a>
+    <nav aria-label="Quick links">
+      <ul>
+        {
+          quickLinks.map((l) => (
+            <li>
+              <a class="btn-ghost btn" href={l.href}>
+                {l.label}
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+    </nav>
+  </section>
+</BaseLayout>
+
+<style>
+  .not-found {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding-block: clamp(2.5rem, 12vw, 5rem) clamp(3rem, 10vw, 5rem);
+  }
+  .eyebrow {
+    text-transform: uppercase;
+    letter-spacing: 0.18em;
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: var(--accent);
+    margin-bottom: 0.75rem;
+  }
+  h1 {
+    font-size: clamp(2.1rem, 9vw, 3.4rem);
+  }
+  .lead {
+    max-width: 36ch;
+    margin-block: 1.1rem 1.75rem;
+    color: var(--ink-soft);
+    font-size: 1.05rem;
+  }
+
+  ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.5rem;
+    margin-top: 1.25rem;
+  }
+</style>

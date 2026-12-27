@@ -12,12 +12,13 @@ const areas = [
 ---
 
 <BaseLayout title="Restaurants — Ca del Baldo Info Point">
+  <h1 class="visually-hidden">Restaurants</h1>
   <SectionNav sections={areas.map(({ id, label }) => ({ id, label }))} />
   <div class="page container">
     {
       areas.map((area) => (
-        <section aria-labelledby={`${area.id}-title`}>
-          <h2 id={area.id} class="section-title">
+        <section id={area.id} aria-labelledby={`${area.id}-title`}>
+          <h2 id={`${area.id}-title`} class="section-title">
             {area.heading}
           </h2>
           <div class="grid">

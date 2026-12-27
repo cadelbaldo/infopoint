@@ -20,7 +20,7 @@ const { sections } = Astro.props;
 <style>
   .section-nav {
     position: sticky;
-    top: 9.75rem;
+    top: var(--header-h);
     z-index: 10;
     margin-bottom: 0.5rem;
     background: color-mix(in srgb, var(--bg) 85%, transparent);
@@ -34,7 +34,7 @@ const { sections } = Astro.props;
     /* center when chips fit; fall back to start (scrollable) when they overflow */
     justify-content: safe center;
     overflow-x: auto;
-    padding: 0.6rem var(--space);
+    padding: 0.5rem var(--space);
     scrollbar-width: none;
     -webkit-overflow-scrolling: touch;
   }
@@ -43,9 +43,11 @@ const { sections } = Astro.props;
   }
 
   .section-nav a {
-    display: inline-block;
+    display: inline-flex;
+    align-items: center;
+    min-height: var(--tap-target);
     white-space: nowrap;
-    padding: 0.45rem 0.95rem;
+    padding: 0 0.95rem;
     border-radius: 999px;
     background: var(--surface);
     border: 1px solid var(--border);
@@ -57,5 +59,56 @@ const { sections } = Astro.props;
   .section-nav a:hover {
     background: var(--surface-2);
     color: var(--accent-strong);
+  }
+
+  /* Scroll hint: fade the chips out towards whichever edge hides more of them.
+     A scroll timeline is only active while the list actually overflows, so a
+     short list that fits (and stays centered) is never masked. */
+  @property --fade-start {
+    syntax: '<length>';
+    inherits: false;
+    initial-value: 0px;
+  }
+  @property --fade-end {
+    syntax: '<length>';
+    inherits: false;
+    initial-value: 0px;
+  }
+
+  @supports (animation-timeline: scroll()) {
+    .section-nav ul {
+      --fade-size: 3rem;
+      mask-image: linear-gradient(
+        to right,
+        transparent,
+        #000 var(--fade-start),
+        #000 calc(100% - var(--fade-end)),
+        transparent
+      );
+      animation:
+        section-nav-fade-start linear both,
+        section-nav-fade-end linear both;
+      animation-timeline: scroll(self inline);
+      animation-range:
+        0 var(--fade-size),
+        calc(100% - var(--fade-size)) 100%;
+    }
+  }
+
+  @keyframes section-nav-fade-start {
+    from {
+      --fade-start: 0px;
+    }
+    to {
+      --fade-start: var(--fade-size);
+    }
+  }
+  @keyframes section-nav-fade-end {
+    from {
+      --fade-end: var(--fade-size);
+    }
+    to {
+      --fade-end: 0px;
+    }
   }
 </style>

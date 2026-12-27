@@ -10,6 +10,7 @@ const activities = (await getCollection('activities')).sort(
 ---
 
 <BaseLayout title="Activities — Ca del Baldo Info Point">
+  <h1 class="visually-hidden">Activities</h1>
   <SectionNav
     sections={activities.map((a) => ({ id: a.id, label: a.data.category }))}
   />
